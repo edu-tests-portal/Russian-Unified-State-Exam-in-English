@@ -1,0 +1,2756 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="google" content="notranslate">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Russian Unified State Exam in English</title>
+<style>
+:root{
+  --bg:#eef6e3;
+  --bg2:#e4f0d5;
+  --card:#ffffff;
+  --accent:#43892f;
+  --accent-dark:#356d25;
+  --accent-soft:#f1f8e8;
+  --ink:#2f2a21;
+  --muted:#676656;
+  --border:#d2dec2;
+  --border-strong:#b8cca0;
+  --warn:#b45309;
+  --warn-bg:#fef3c7;
+  --danger:#b91c1c;
+  --danger-bg:#fee2e2;
+  --ok:#166534;
+  --ok-bg:#dcfce7;
+  --radius:14px;
+  --shadow:0 2px 10px rgba(47,42,33,.06);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+body.testing{user-select:none;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none}
+body.testing input,body.testing textarea{user-select:text;-webkit-user-select:text;-moz-user-select:text;-ms-user-select:text}
+body.testing.blurred #app{filter:blur(18px);pointer-events:none}
+
+/* Watermark layer */
+#wm-layer{
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:900;
+  pointer-events:none;
+  background-repeat:repeat;
+}
+body.testing #wm-layer{display:block}
+
+/* Privacy veil */
+#privacy-veil{
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:2000;
+  background:rgba(47,42,33,.45);
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+body.testing.blurred #privacy-veil{display:flex}
+.veil-card{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:28px 32px;
+  max-width:440px;
+  text-align:center;
+  box-shadow:0 12px 36px rgba(0,0,0,.18);
+  border:1px solid var(--border);
+}
+.veil-card h2{margin:0 0 8px;font-size:21px;color:var(--ink)}
+.veil-card p{margin:0;color:var(--muted);font-size:15px}
+
+/* Top sticky bar during test */
+#topbar{
+  display:none;
+  position:sticky;
+  top:0;
+  z-index:800;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--border);
+  padding:10px 18px;
+}
+body.testing #topbar{display:block}
+.topbar-inner{
+  max-width:1080px;
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.tb-left{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tb-title{font-weight:700;font-size:15px;color:var(--ink)}
+.tb-step{
+  font-size:13px;
+  font-weight:600;
+  color:var(--accent-dark);
+  background:var(--bg2);
+  padding:4px 10px;
+  border-radius:999px;
+}
+.tb-timer{
+  font-variant-numeric:tabular-nums;
+  font-weight:700;
+  font-size:16px;
+  padding:6px 14px;
+  border-radius:999px;
+  background:var(--accent-soft);
+  color:var(--accent-dark);
+  border:1px solid var(--border);
+}
+.tb-timer.warn{background:var(--warn-bg);color:var(--warn);border-color:#f59e0b}
+.tb-timer.danger{background:var(--danger-bg);color:var(--danger);border-color:#ef4444;animation:pulse 1.2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+
+/* Warning toast / banner */
+#toast-wrap{
+  position:fixed;
+  top:68px;
+  right:16px;
+  left:16px;
+  z-index:1500;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:8px;
+  pointer-events:none;
+}
+.toast{
+  pointer-events:auto;
+  max-width:640px;
+  width:100%;
+  background:#fffbeb;
+  border:1px solid #f59e0b;
+  border-left:5px solid #d97706;
+  color:#78350f;
+  padding:12px 16px;
+  border-radius:10px;
+  box-shadow:0 6px 20px rgba(0,0,0,.12);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  font-size:14px;
+}
+.toast.danger{background:#fef2f2;border-color:#ef4444;border-left-color:#b91c1c;color:#7f1d1d}
+.toast button{
+  background:transparent;
+  border:1px solid currentColor;
+  color:inherit;
+  border-radius:6px;
+  padding:4px 10px;
+  font-size:13px;
+  font-weight:600;
+  cursor:pointer;
+  flex-shrink:0;
+}
+
+/* Main container */
+#app{max-width:1080px;margin:0 auto;padding:24px 18px 60px}
+#app.narrow{max-width:740px}
+
+.page-title{margin:0 0 4px;font-size:32px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.page-sub{margin:0 0 22px;font-size:15px;color:var(--muted)}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:22px 24px;
+  box-shadow:var(--shadow);
+  margin-bottom:18px;
+}
+
+/* Rules list matching IMG_0302 */
+.rules-list{margin:0;padding-left:20px}
+.rules-list li{margin:0 0 11px;font-size:15.5px;color:var(--ink)}
+.rules-list li:last-child{margin-bottom:0}
+.rules-list li::marker{color:var(--accent);font-size:1.1em}
+
+/* Form fields */
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:700;font-size:15px;margin-bottom:6px;color:var(--ink)}
+.field input[type="text"]{
+  width:100%;
+  padding:12px 14px;
+  font-size:16px;
+  border:1.5px solid var(--border-strong);
+  border-radius:10px;
+  background:#fff;
+  color:var(--ink);
+  outline:none;
+  transition:border-color .15s,box-shadow .15s;
+}
+.field input[type="text"]:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(67,137,47,.15)}
+
+.info-strip{
+  background:var(--accent-soft);
+  border:1px solid var(--border);
+  border-left:4px solid var(--accent);
+  border-radius:10px;
+  padding:12px 14px;
+  font-size:14.5px;
+  color:var(--muted);
+  margin:18px 0;
+}
+.warn-strip{
+  background:#fffbeb;
+  border:1px solid #fcd34d;
+  border-left:4px solid #d97706;
+  border-radius:10px;
+  padding:11px 14px;
+  font-size:14px;
+  color:#78350f;
+  margin:12px 0 16px;
+}
+
+/* Buttons */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  padding:13px 22px;
+  border-radius:10px;
+  border:none;
+  font-size:16px;
+  font-weight:700;
+  cursor:pointer;
+  transition:background .15s,transform .05s,opacity .15s;
+  text-decoration:none;
+}
+.btn:active:not(:disabled){transform:translateY(1px)}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover:not(:disabled){background:var(--accent-dark)}
+.btn-full{width:100%;padding:15px 22px;font-size:17px}
+.btn-secondary{background:#fff;color:var(--ink);border:1.5px solid var(--border-strong)}
+.btn-secondary:hover:not(:disabled){background:var(--bg)}
+.btn-danger{background:var(--danger);color:#fff}
+
+/* Section & exercise headers */
+.sec-badge{
+  display:inline-block;
+  font-size:12.5px;
+  font-weight:700;
+  letter-spacing:.03em;
+  text-transform:uppercase;
+  color:var(--accent-dark);
+  background:var(--bg2);
+  padding:4px 11px;
+  border-radius:999px;
+  margin-bottom:8px;
+}
+.ex-title{margin:0 0 10px;font-size:22px;font-weight:800;color:var(--ink)}
+.ru-rubric{
+  background:#f8fbf3;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:13px 16px;
+  font-size:15px;
+  color:var(--ink);
+  margin-bottom:18px;
+}
+.ru-rubric strong{color:var(--accent-dark)}
+
+/* Custom protected audio player */
+.player-box{
+  background:var(--accent-soft);
+  border:1.5px solid var(--border-strong);
+  border-radius:12px;
+  padding:16px 18px;
+  margin-bottom:20px;
+}
+.player-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.player-status{font-size:14.5px;font-weight:700;color:var(--accent-dark)}
+.player-status.err{color:var(--danger)}
+.player-status.done{color:var(--muted)}
+.player-time{font-variant-numeric:tabular-nums;font-size:14px;font-weight:600;color:var(--muted)}
+.prog-track{
+  width:100%;
+  height:10px;
+  background:var(--bg2);
+  border-radius:999px;
+  overflow:hidden;
+  pointer-events:none;
+  margin:10px 0 8px;
+  border:1px solid var(--border);
+}
+.prog-fill{height:100%;width:0%;background:var(--accent);transition:width .25s linear}
+.player-note{font-size:13px;color:var(--muted);margin:6px 0 0}
+
+/* Statements list */
+.stmt-list{margin:0 0 18px;padding:14px 18px;background:#fafcf7;border:1px solid var(--border);border-radius:10px}
+.stmt-item{padding:6px 0;border-bottom:1px dashed var(--border);font-size:15.5px}
+.stmt-item:last-child{border-bottom:none}
+.stmt-num{display:inline-block;min-width:26px;font-weight:800;color:var(--accent-dark)}
+
+/* Matching selector rows */
+.match-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  padding:11px 14px;
+  border:1px solid var(--border);
+  border-radius:10px;
+  margin-bottom:10px;
+  background:#fff;
+}
+.match-label{font-weight:700;font-size:15.5px;min-width:110px}
+.pill-group{display:flex;gap:7px;flex-wrap:wrap}
+.pill-btn{
+  min-width:42px;
+  height:40px;
+  padding:0 12px;
+  border-radius:9px;
+  border:1.5px solid var(--border-strong);
+  background:#fff;
+  color:var(--ink);
+  font-size:15px;
+  font-weight:700;
+  cursor:pointer;
+  transition:all .12s;
+}
+.pill-btn:hover{border-color:var(--accent);background:var(--accent-soft)}
+.pill-btn.active{background:var(--accent);color:#fff;border-color:var(--accent-dark)}
+.pill-btn.dup{border-color:#d97706;box-shadow:0 0 0 2px rgba(217,119,6,.25)}
+
+/* Summary answer strip (EGE table preview) */
+.ege-table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:14px;
+  font-size:15px;
+  text-align:center;
+}
+.ege-table th,.ege-table td{
+  border:1px solid var(--border-strong);
+  padding:8px 6px;
+}
+.ege-table th{background:var(--bg2);color:var(--accent-dark);font-weight:700}
+.ege-table td{font-weight:700;min-width:36px;background:#fff}
+.ege-table td.dup-cell{background:#fef3c7;color:#92400e}
+
+/* T/F/NS cards */
+.tfn-card{
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:14px 16px;
+  margin-bottom:12px;
+  background:#fff;
+}
+.tfn-text{font-size:15.5px;margin-bottom:10px}
+.tfn-text strong{color:var(--accent-dark);margin-right:6px}
+
+/* MCQ items */
+.mcq-card{
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:15px 17px;
+  margin-bottom:14px;
+  background:#fff;
+}
+.mcq-q{font-size:15.5px;font-weight:700;margin-bottom:10px}
+.mcq-num{
+  display:inline-block;
+  background:var(--bg2);
+  color:var(--accent-dark);
+  padding:2px 8px;
+  border-radius:6px;
+  margin-right:8px;
+  font-size:14px;
+}
+.mcq-opt{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  width:100%;
+  text-align:left;
+  padding:10px 13px;
+  margin-bottom:7px;
+  border:1.5px solid var(--border);
+  border-radius:9px;
+  background:#fff;
+  color:var(--ink);
+  font-size:15px;
+  cursor:pointer;
+  transition:all .12s;
+}
+.mcq-opt:last-child{margin-bottom:0}
+.mcq-opt:hover{border-color:var(--accent);background:var(--accent-soft)}
+.mcq-opt.active{border-color:var(--accent-dark);background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.mcq-opt-idx{
+  font-weight:800;
+  color:var(--accent-dark);
+  min-width:22px;
+}
+
+/* Reading text blocks */
+.text-card{
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:16px 18px;
+  margin-bottom:14px;
+  background:#fff;
+}
+.text-letter{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:30px;
+  height:30px;
+  border-radius:8px;
+  background:var(--accent);
+  color:#fff;
+  font-weight:800;
+  margin-right:8px;
+}
+.passage{font-size:15.5px;line-height:1.68;color:var(--ink)}
+.passage h3{margin:0 0 12px;font-size:19px;color:var(--ink)}
+.passage p{margin:0 0 12px}
+.passage p:last-child{margin-bottom:0}
+
+.gap-badge{
+  display:inline-block;
+  padding:1px 9px;
+  margin:0 3px;
+  border-radius:6px;
+  background:var(--bg2);
+  border:1.5px solid var(--accent);
+  color:var(--accent-dark);
+  font-weight:800;
+  font-size:14px;
+  white-space:nowrap;
+}
+.gap-badge.filled{background:var(--accent);color:#fff}
+
+/* Two-column split for long reading / lexical cloze / writing 38 */
+.split-grid{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:20px;
+  align-items:start;
+}
+.sticky-pane{
+  position:sticky;
+  top:72px;
+  max-height:calc(100vh - 96px);
+  overflow-y:auto;
+  padding-right:4px;
+}
+@media (max-width:860px){
+  .split-grid{grid-template-columns:1fr}
+  .sticky-pane{position:static;max-height:none;overflow:visible}
+}
+
+/* Grammar / Word formation visual EGE sheet inputs */
+.gram-block{
+  border:1px solid var(--border);
+  border-radius:11px;
+  padding:16px 18px;
+  margin-bottom:14px;
+  background:#fff;
+}
+.gram-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:10px;
+  flex-wrap:wrap;
+}
+.gram-num{
+  font-weight:800;
+  color:var(--accent-dark);
+  background:var(--bg2);
+  padding:3px 10px;
+  border-radius:7px;
+  font-size:14.5px;
+}
+.base-word{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-weight:800;
+  font-size:15px;
+  letter-spacing:.08em;
+  background:#f3f4f6;
+  border:1.5px solid #cbd5e1;
+  color:#1e293b;
+  padding:4px 12px;
+  border-radius:7px;
+}
+.gram-text{font-size:15.5px;line-height:1.7;margin-bottom:12px}
+.ege-input-wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ege-input{
+  width:100%;
+  max-width:360px;
+  padding:11px 14px;
+  font-size:16px;
+  font-weight:700;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  text-transform:uppercase;
+  letter-spacing:.09em;
+  border:2px solid var(--border-strong);
+  border-radius:9px;
+  background:#fafcf7;
+  color:var(--ink);
+  outline:none;
+}
+.ege-input::placeholder{text-transform:none;letter-spacing:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-weight:400;color:#94a3b8}
+.ege-input:focus{border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px rgba(67,137,47,.15)}
+
+/* Writing section */
+.email-box{
+  background:#fafcf7;
+  border:1px solid var(--border-strong);
+  border-radius:10px;
+  padding:16px 18px;
+  margin-bottom:16px;
+  font-size:15px;
+}
+.email-meta{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:13.5px;
+  color:var(--muted);
+  border-bottom:1px solid var(--border);
+  padding-bottom:8px;
+  margin-bottom:10px;
+}
+.writing-ta{
+  width:100%;
+  min-height:280px;
+  padding:14px 16px;
+  font-size:16px;
+  line-height:1.6;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  border:1.5px solid var(--border-strong);
+  border-radius:10px;
+  background:#fff;
+  color:var(--ink);
+  resize:vertical;
+  outline:none;
+}
+.writing-ta:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(67,137,47,.15)}
+.wc-bar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:10px;
+  padding:10px 14px;
+  border-radius:9px;
+  background:#f8fafc;
+  border:1px solid var(--border);
+  font-size:14px;
+}
+.wc-badge{
+  font-weight:800;
+  padding:4px 11px;
+  border-radius:999px;
+  font-size:14px;
+  background:#e2e8f0;
+  color:#334155;
+}
+.wc-badge.ok{background:var(--ok-bg);color:var(--ok)}
+.wc-badge.warn{background:var(--warn-bg);color:var(--warn)}
+.wc-badge.bad{background:var(--danger-bg);color:var(--danger)}
+
+.opt-switch{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-bottom:16px;
+}
+@media (max-width:600px){.opt-switch{grid-template-columns:1fr}}
+.opt-card-btn{
+  text-align:left;
+  padding:14px 16px;
+  border-radius:11px;
+  border:2px solid var(--border-strong);
+  background:#fff;
+  cursor:pointer;
+  transition:all .15s;
+}
+.opt-card-btn:hover{border-color:var(--accent);background:var(--accent-soft)}
+.opt-card-btn.active{border-color:var(--accent-dark);background:var(--accent-soft);box-shadow:0 0 0 3px rgba(67,137,47,.15)}
+.opt-card-btn .oc-num{font-weight:800;font-size:16px;color:var(--accent-dark);margin-bottom:3px}
+.opt-card-btn .oc-desc{font-size:14px;color:var(--muted)}
+
+.survey-table{
+  width:100%;
+  border-collapse:collapse;
+  margin:12px 0;
+  font-size:14.5px;
+}
+.survey-table th,.survey-table td{
+  border:1px solid var(--border-strong);
+  padding:9px 12px;
+  text-align:left;
+}
+.survey-table th{background:var(--bg2);color:var(--accent-dark)}
+.survey-table td:last-child,.survey-table th:last-child{text-align:center;font-weight:700;width:110px}
+
+.chart-wrap{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:14px;
+  margin:12px 0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+.chart-legend{font-size:14px;display:flex;flex-direction:column;gap:8px}
+.leg-item{display:flex;align-items:center;gap:9px}
+.leg-swatch{width:16px;height:16px;border-radius:4px;border:1px solid #334155;flex-shrink:0}
+
+/* Footer nav */
+.nav-footer{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:12px;
+  margin-top:22px;
+}
+
+/* Modals */
+.modal-backdrop{
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:1800;
+  background:rgba(47,42,33,.5);
+  align-items:center;
+  justify-content:center;
+  padding:18px;
+}
+.modal-backdrop.open{display:flex}
+.modal-box{
+  background:#fff;
+  border-radius:var(--radius);
+  max-width:480px;
+  width:100%;
+  padding:24px;
+  box-shadow:0 16px 40px rgba(0,0,0,.22);
+  border:1px solid var(--border);
+}
+.modal-box h3{margin:0 0 10px;font-size:19px}
+.modal-box p{margin:0 0 16px;font-size:15px;color:var(--muted)}
+.modal-actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+
+/* Submitting / Done / Recovery screens */
+.center-card{text-align:center;padding:34px 26px}
+.spinner{
+  width:42px;height:42px;
+  border:4px solid var(--bg2);
+  border-top-color:var(--accent);
+  border-radius:50%;
+  margin:0 auto 16px;
+  animation:spin .8s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.check-icon{
+  width:56px;height:56px;
+  border-radius:50%;
+  background:var(--ok-bg);
+  color:var(--ok);
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-size:30px;
+  font-weight:800;
+  margin-bottom:14px;
+}
+.recovery-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.hidden{display:none!important}
+
+@media print{
+  body *{display:none!important}
+  body::after{
+    content:"Printing this exam is disabled.";
+    display:block!important;
+    font-size:20px;
+    padding:40px;
+    text-align:center;
+  }
+}
+</style>
+</head>
+<body>
+
+<div id="wm-layer" aria-hidden="true"></div>
+
+<div id="privacy-veil" aria-live="polite">
+  <div class="veil-card">
+    <h2>Test paused</h2>
+    <p>Return to this window to continue your test.</p>
+  </div>
+</div>
+
+<div id="topbar">
+  <div class="topbar-inner">
+    <div class="tb-left">
+      <span class="tb-title">Russian Unified State Exam in English</span>
+      <span class="tb-step" id="tb-step">Exercise 1 of 11</span>
+    </div>
+    <div class="tb-timer" id="tb-timer">03:10:00</div>
+  </div>
+</div>
+
+<div id="toast-wrap" aria-live="polite"></div>
+
+<div id="app" class="narrow"></div>
+
+<!-- Confirmation Modal -->
+<div id="confirm-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <h3 id="cm-title">Continue to the next exercise?</h3>
+    <p id="cm-body"></p>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-secondary" id="cm-cancel">Cancel</button>
+      <button type="button" class="btn btn-primary" id="cm-ok">Continue</button>
+    </div>
+  </div>
+</div>
+
+<!-- Hidden audio elements (staggered preloading; never shown with native controls) -->
+<audio id="aud-1" preload="none" playsinline></audio>
+<audio id="aud-2" preload="none" playsinline></audio>
+<audio id="aud-3" preload="none" playsinline></audio>
+
+<!-- Fallback hidden iframe for POST form delivery -->
+<iframe name="gfsink" id="gfsink" class="hidden" title="submission"></iframe>
+
+<script>
+(function(){
+"use strict";
+
+/* ============================================================================
+   CONFIGURATION BLOCK (9-FIELD GOOGLE FORM CONTRACT — ZERO-KEY CLIENT)
+   ============================================================================ */
+const CONFIG = {
+  TEST_TITLE: "Russian Unified State Exam in English",
+  DURATION_MIN: 190,
+  ASSET_VERSION: "1.0",
+  AUDIO: {
+    1: "./audio1.mp3",
+    2: "./audio2.mp3",
+    3: "./audio3.mp3"
+  },
+  FORM_ACTION: "https://docs.google.com/forms/d/e/1FAIpQLScQrq9HT3ljuR95DYIsHK9nR7JgXsBx_P0fjz9IkHB1Y5gSDA/formResponse",
+  ENTRY: {
+    firstName:       "entry.924929592",   // 1. Name
+    surname:         "entry.1953575562",  // 2. surname
+    group:           "entry.532766919",   // 3. group
+    testScore:       "entry.112919818",   // 4. test_score ("Ожидает проверки")
+    testErrors:      "entry.1408239059",  // 5. test_errors (JSON Tasks 1-36)
+    integrity:       "entry.262719469",   // 6. integrity score (Russian report)
+    writing37:       "entry.1048184824",  // 7. writing_37 (Raw Email)
+    writing38Option: "entry.111568099",   // 8. writing_38_option ("38.1" / "38.2")
+    writing38:       "entry.1357893529"   // 9. writing_38 (Raw Essay)
+  },
+  STORE_PROG: "ruse_eng_11_v23_prog",
+  STORE_DONE: "ruse_eng_11_v23_done",
+  STORE_ATT:  "ruse_eng_11_v23_att"
+};
+
+/* ============================================================================
+   EXAM CONTENT DATA (ZERO KEYS, ZERO HASHES, ZERO GRADING LOGIC)
+   ============================================================================ */
+const TASK1_STATEMENTS = [
+  "1. A flexible university timetable can make it harder to settle into a regular routine.",
+  "2. Taking a part-time job at university can help your budget in more ways than one.",
+  "3. Doing well at school doesn't always prepare you for basic everyday tasks.",
+  "4. Keeping up with sports and hobbies gets much harder once you start university.",
+  "5. Getting to your next class on time isn't always possible when it's at the other end of campus.",
+  "6. With so many student expenses adding up, it makes sense to start putting money aside early.",
+  "7. Without anyone watching over you, you have to make yourself stay focused."
+];
+
+const TASK2_STATEMENTS = [
+  { id:"2A", letter:"A", text:"Amy went outside to calm down instead of getting on with her studies." },
+  { id:"2B", letter:"B", text:"Amy lost her temper and yelled at Jeff as soon as he opened his door." },
+  { id:"2C", letter:"C", text:"Jeff didn't keep his music down for long after Amy left his room." },
+  { id:"2D", letter:"D", text:"George's parents work from home most of the week." },
+  { id:"2E", letter:"E", text:"Amy and Jeff get into heated arguments quite frequently." },
+  { id:"2F", letter:"F", text:"When Amy complains, her parents just give Jeff a warning instead of actually punishing him." },
+  { id:"2G", letter:"G", text:"George's parents don't like it when he uses their bathroom." }
+];
+
+const TASK3_9 = [
+  { id:"3", q:"According to Rhonda, the core principle of a raw food diet is that food must",
+    opts:["never be heated above a certain temperature.","contain no animal products at all.","be eaten at room temperature or colder."] },
+  { id:"4", q:"How does Rhonda describe her transition to a raw food diet?",
+    opts:["It came naturally to her because she rarely cooked before.","It was hard at first because she was used to cooking.","It remained frustrating for her even after a couple of years."] },
+  { id:"5", q:"What does Rhonda reveal about the range of foods she actually eats?",
+    opts:["She is a strict vegetarian who eats no fish or dairy.","She avoids all legumes because raw beans contain harmful toxins.","She eats some animal products as well as sprouted beans."] },
+  { id:"6", q:"Why does Rhonda mention her vegetarian burger recipe?",
+    opts:["To show that raw food cookbooks rely heavily on expensive kitchen equipment.","To show that dishes that take a long time to prepare can still taste great.","To argue that raw burgers are quicker to make than conventionally cooked ones."] },
+  { id:"7", q:"What is Rhonda's attitude towards freezing raw meals?",
+    opts:["She rules it out entirely because it violates raw-diet rules.","She prefers it to refrigeration because it preserves nutrients more effectively.","She says it's possible, but it works against one of her main reasons for the diet."] },
+  { id:"8", q:"What does Rhonda say about the raw food diet from her own experience?",
+    opts:["It has given her more energy and made her fitter, but it isn't right for everyone.","It guarantees identical health improvements for anyone willing to try it.","It requires less effort to maintain once a person gets into better shape."] },
+  { id:"9", q:"What practical advice does Rhonda give listeners at the end of the interview?",
+    opts:["Eliminate cooked meat completely and switch exclusively to fresh produce.","Eat cooked meals as usual, but add plenty of fresh raw food every day.","Avoid eating burgers altogether unless they are prepared in a dehydrator."] }
+];
+
+const TASK10_HEADINGS = [
+  "1. Built to repair itself",
+  "2. Tips for better sleep",
+  "3. Messages across deep valleys",
+  "4. Why effort raises value",
+  "5. Nature as an engineer",
+  "6. A backup for global crops",
+  "7. Earth's culture in space",
+  "8. Biology behind late nights"
+];
+
+const TASK10_TEXTS = [
+  { id:"10A", letter:"A", text:"During adolescence, the human brain starts releasing melatonin — the hormone that triggers sleep — roughly two hours later than it does in adults or young children. Because of this shift in the body clock, many 16- to 18-year-olds struggle to fall asleep before midnight and feel exhausted during early morning classes. Scientists stress that this pattern is a temporary biological stage rather than a sign of laziness or poor discipline. In several countries, secondary schools that pushed their first bell back by forty-five minutes reported higher attendance and better concentration in lessons." },
+  { id:"10B", letter:"B", text:"In 1977, NASA launched two Voyager spacecraft to explore the outer planets and eventually travel beyond our solar system. Attached to each probe is a gold-plated copper disc built to survive for up to a billion years. A team led by astronomer Carl Sagan filled the record with spoken greetings in fifty-five languages, sounds of whales and rainfall, and music ranging from Bach to rock and roll. Simple diagrams engraved on the cover explain to any future finder how to play it, making the disc a kind of snapshot of life on Earth." },
+  { id:"10C", letter:"C", text:"When Japan introduced its ultra-fast bullet trains in the late twentieth century, engineers ran into an unexpected noise problem. Every time a train shot out of a narrow tunnel, the air pushed ahead of it created a loud boom that shook nearby houses. The solution came from Eiji Nakatsu, an engineer who happened to be a keen birdwatcher. He noticed how a kingfisher dives straight into water with barely a splash thanks to its long, wedge-shaped beak. Modelling the front of the train on the bird's beak cut the noise dramatically while saving electricity and increasing speed." },
+  { id:"10D", letter:"D", text:"Deep inside a frozen sandstone mountain on a remote Norwegian island sits one of the world's most secure storerooms. It holds neither gold nor secret documents, but more than a million packets of seeds from nearly every country on Earth. Kept at minus eighteen degrees Celsius, the vault acts as a safety copy for national seed banks. If war, plant disease, or extreme weather wipes out a vital harvest such as wheat or rice, scientists can withdraw healthy duplicates from the Arctic shelves and help farmers replant lost varieties." },
+  { id:"10E", letter:"E", text:"On La Gomera, a small volcanic island off the coast of northwest Africa, steep hills and deep gorges once made travelling from one village to another slow and tiring. Long before mobile phones existed, local shepherds developed Silbo Gomero, a whistled version of Spanish that could carry clear instructions more than three kilometres away. Different tones and rhythms represent specific vowels and consonants, allowing speakers to express almost anything you'd say in everyday conversation. Although modern roads and phones made whistling less necessary, island schools now teach it to every pupil so the skill does not disappear." },
+  { id:"10F", letter:"F", text:"Modern concrete buildings near the sea rarely last more than fifty years before saltwater corrodes the steel inside and causes deep cracks. Surprisingly, ancient Roman harbours and breakwaters have survived crashing waves for over two millennia and actually grow tougher over time. Researchers studying samples from old Italian ports recently uncovered the secret behind this durability. Roman builders mixed volcanic ash with tiny white lumps of lime that remained locked inside the stone. Whenever rainwater or seawater seeps into a fresh crack, it dissolves those lime pockets, forming new crystals that seal the damage automatically." },
+  { id:"10G", letter:"G", text:"Why do people often feel unusually proud of a wobbly bookshelf they put together themselves? Behavioural economists call this habit the \"IKEA effect\", after the furniture brand famous for flat-pack kits. In controlled experiments, volunteers who folded simple paper frogs or assembled basic storage boxes consistently priced their own creations much higher than identical items made by experts. Psychologists suggest that putting in the work ourselves gives us a strong sense of ownership and pride. Knowing this, some food companies deliberately leave one minor step — such as cracking a fresh egg into a cake mix — for home cooks to complete." }
+];
+
+const TASK11_FRAGMENTS = [
+  "1. so there is no need for chemical pesticides",
+  "2. were designed to protect as many as",
+  "3. can reach local shops within hours of",
+  "4. were kept strictly closed to visitors until",
+  "5. how forgotten urban spaces can grow fresh food",
+  "6. which are carefully tuned to supply",
+  "7. no matter what the weather is like"
+];
+
+const TASK12_18_PARAGRAPHS = [
+  "By the end of her very first four-hour watch on the open deck — eyes watering against the biting spray as she scanned the grey swell — nineteen-year-old Maya knew she had misjudged whale research. After years of devouring glossy wildlife documentaries, she had pictured breaching humpbacks silhouetted against sunlit fjords. Instead, The Albatross, a weather-beaten research vessel off northern Iceland, greeted her with freezing drizzle and a cramped cabin smelling of diesel and damp wool.",
+  "Maya was no stranger to choppy water, which was why she had expected to take the North Atlantic in her stride. Growing up on the Scottish coast, she had crewed small dinghies with her uncle since she was fourteen and prided herself on a cast-iron stomach. Besides, The Albatross was no amateur outfit: Dr Henriksson, the marine biologist leading the survey, had logged twenty seasons in Arctic waters alongside seasoned crew members who knew every reef in the bay. Yet within two hours of clearing the headland, a steep cross-swell had Maya gripping the rail, humbling her confidence.",
+  "Once her nausea eased on day three, Maya began to grasp the unspoken discipline of fieldwork. Tour boats leaving Húsavík harbour often surged straight toward any distant plume of mist, eager to give passengers a close-up. Henriksson operated by the opposite code. Whenever a spout rose on the horizon, the skipper, following Henriksson's orders, killed the engine immediately and let The Albatross drift on the current. Racing after a humpback wasted scarce fuel, while propeller noise drove the animals into deeper dives. Instead, Maya helped lower a hydrophone — an underwater microphone — to pick up low, resonant calls travelling kilometres beneath the hull.",
+  "By the fourth afternoon, Henriksson trusted Maya with the photo-identification kit: a heavy telephoto camera inside a padded waterproof sleeve, paired with a digital voice recorder clipped to her collar. Catching a sharp shot of a whale's fluke — the underside of its tail — was only half the job. Unable to spare a hand for a paper notebook on a pitching deck, Maya had to speak the GPS coordinates aloud into the recorder. Each evening, she plugged both devices into the cabin laptop to save the files and recharge their batteries overnight.",
+  "Even with the hydrophone humming, long shifts often produced nothing but blank log sheets, though Henriksson insisted recording where whales weren't feeding was just as valuable. Still, by Friday afternoon, with The Albatross due back in port the next morning and a severe gale forecast for dawn, Maya feared she might go ashore without a single usable photograph. Then the hydrophone crackled with deep, pulsing groans — startlingly close. Seconds later, two vast, barnacle-scarred backs sliced through the swell forty metres off the stern.",
+  "Maya braced her elbows against the rail and raised the lens as the larger female arched into a steep dive. For three breathless seconds, her dripping fluke hung upright against the pewter sky, revealing a unique mosaic of white scars and a jagged notch along one edge. Marine biologists often call a humpback's tail a living passport, and down in the cabin minutes later, Maya saw why. Zooming in on her shot, Henriksson matched that ragged notch against an international photo catalogue. The same female had been logged four winters earlier off northern Norway, and once before near the Caribbean. With one quick click of the shutter, Maya had added a fresh stamp to a journey spanning half an ocean.",
+  "On the deck of The Albatross as it steamed back into harbour, Maya watched the town lights blur into the sleet. Her fleece still reeked of diesel, her knuckles were chapped raw from the salt, and nine out of ten files on her memory card showed empty grey water. Yet as she scrolled back to that single sharp fluke and began mentally drafting her application for next season's crew, she laughed softly to herself. Despite the cold, the endless waiting, and the bruises from a rolling bunk, she had unmistakably caught the bug."
+];
+
+const TASK12_18 = [
+  { id:"12", q:"What does the word <em>watch</em> in Paragraph 1 refer to?",
+    opts:["A piece of navigation equipment.","A wildlife documentary episode.","A scheduled period of lookout duty.","A device for timing whale dives."] },
+  { id:"13", q:"Why had Maya expected to cope easily with the sea conditions?",
+    opts:["She had sailed before and believed she wouldn't get seasick.","She had already worked alongside Dr Henriksson in Arctic waters.","The waters around the headland were known for staying unusually calm.","Her uncle had trained her to crew large research vessels."] },
+  { id:"14", q:"Unlike local tour boats, Henriksson's crew",
+    opts:["steer straight toward any distant plume of mist.","keep moving at low speed to stay steady in the current.","wait until whales dive deeply before lowering their microphone.","switch off the engine and drift silently instead of pursuing whales."] },
+  { id:"15", q:"What is true about the photo-identification kit Maya used?",
+    opts:["The camera was waterproof without any extra covering.","She jotted down GPS notes in a paper notebook on deck.","Its devices needed regular recharging in the cabin.","The voice recorder was built directly into the camera body."] },
+  { id:"16", q:"Why was Maya particularly anxious on Friday afternoon?",
+    opts:["The hydrophone had stopped picking up underwater calls.","Time was running out for her to get a good photograph.","Dr Henriksson was dissatisfied with her empty log sheets.","A sudden gale had forced the boat back toward the harbour."] },
+  { id:"17", q:"A humpback whale's tail is compared to a <em>living passport</em> because",
+    opts:["it lets scientists identify an individual whale and trace its travels.","whales receive legal protection when they cross national borders.","researchers attach tracking chips to it before a whale migrates.","its markings fade completely once the whale leaves Arctic waters."] },
+  { id:"18", q:"The expression <em>caught the bug</em> in the last paragraph means that Maya had ...",
+    opts:["come down with an illness from the freezing weather.","failed to shake off her seasickness during the trip.","spotted a technical fault in her digital photo files.","developed a strong enthusiasm for whale research."] }
+];
+
+const TASK19_24 = [
+  { groupTitle:"The Secret History of the Rubik's Cube", items:[
+    { id:"19", base:"MAKE", before:"When Hungarian architecture professor Ernő Rubik first twisted his puzzle in 1974, he never imagined it would become a global craze. His very first working prototype, ", after:" from wooden blocks held together by rubber bands, was designed simply to help his students visualise 3D movement." },
+    { id:"20", base:"SELL", before:"Yet once the colourful plastic version reached international toy shops in 1980, demand exploded overnight. By 1982, more than 100 million cubes ", after:" worldwide, turning a classroom experiment into the best-selling puzzle in history." },
+    { id:"21", base:"THEY", before:"Today, top \"speedcubers\" still compete to solve a scrambled cube in just a few seconds. Serious competitors rarely leave a new cube untouched: they take it apart and lubricate the inner springs ", after:" so the layers spin faster." }
+  ]},
+  { groupTitle:"A Documentary Made in the Rain", items:[
+    { id:"22", base:"PACK", before:"Last Saturday, my classmate Leo and I spent six hours filming a short documentary in the rain for our school media contest. On the bus home, Leo stared miserably at his soaked trainers. \"I wish I ", after:" a spare pair of socks before we left,\" he muttered, shivering beside the window." },
+    { id:"23", base:"IMPRESS", before:"Back at home, we uploaded the clips to my laptop and watched them nervously. The festival screening wasn't until Monday afternoon, and neither of us believed our low-budget footage ", after:" the judges, especially since other teams had hired drones and studio lights." },
+    { id:"24", base:"LOOK", before:"To our astonishment, our raw, rainy street interviews won first prize. Looking back at Monday's screening, I realise that if we had waited for sunny weather, the final scene ", after:" far less authentic on the big screen." }
+  ]}
+];
+
+const TASK25_29 = {
+  groupTitle:"The Hidden Art of Foley",
+  items:[
+    { id:"25", base:"EFFECT", before:"When you watch an action film, the crunch of snow underfoot or the clatter of a teacup feels completely real. Yet recording quiet sounds directly on a busy film set is often ", after:" because distant traffic, wind, and humming studio lights ruin the audio." },
+    { id:"26", base:"VARY", before:"Instead, specialists known as Foley artists recreate everyday sounds inside a silent studio after filming wraps. A typical Foley room looks less like a recording booth and more like a scrapyard filled with an astonishing ", after:" of props: old leather boots, gravel trays, heavy metal doors, and crates of fresh vegetables." },
+    { id:"27", base:"ACCURATE", before:"Pressing cornstarch inside a cloth pouch mimics footsteps on crisp snow, while snapping a bunch of celery reproduces the sound of a breaking bone with chilling ", after:"." },
+    { id:"28", base:"CONVINCE", before:"Timing is everything: artists watch the screen live and match an actor's pace so ", after:" that audiences never suspect the sound was recorded long after filming." },
+    { id:"29", base:"REPLACE", before:"Even in an era of vast digital sound libraries, skilled Foley artists remain ", after:" because no computer algorithm can capture the subtle human rhythm of a live performance." }
+  ]
+};
+
+const TASK30_36 = [
+  { id:"30", opts:["adapt","adopt","alter","amend"] },
+  { id:"31", opts:["set","brought","carried","turned"] },
+  { id:"32", opts:["scene","gaze","glimpse","stare"] },
+  { id:"33", opts:["kept","came","made","put"] },
+  { id:"34", opts:["time","signal","alert","notice"] },
+  { id:"35", opts:["Despite","Although","However","Whereas"] },
+  { id:"36", opts:["given","known","granted","sure"] }
+];
+
+const SCREEN_NAMES = [
+  "№1 (Ауд. 1)",
+  "№2 (Ауд. 2)",
+  "№3 (Ауд. 3–9)",
+  "№4 (Чт. 10)",
+  "№5 (Чт. 11)",
+  "№6 (Чт. 12–18)",
+  "№7 (Грам. 19–24)",
+  "№8 (Словообр. 25–29)",
+  "№9 (Лекс. 30–36)",
+  "№10 (Письмо 37)",
+  "№11 (Эссе 38)"
+];
+
+const OBJECTIVE_IDS = [
+  "1A","1B","1C","1D","1E","1F",
+  "2A","2B","2C","2D","2E","2F","2G",
+  "3","4","5","6","7","8","9",
+  "10A","10B","10C","10D","10E","10F","10G",
+  "11A","11B","11C","11D","11E","11F",
+  "12","13","14","15","16","17","18",
+  "19","20","21","22","23","24",
+  "25","26","27","28","29",
+  "30","31","32","33","34","35","36"
+];
+
+const GRAMMAR_IDS = ["19","20","21","22","23","24","25","26","27","28","29"];
+
+/* ============================================================================
+   STATE, DEVICE DETECTION & UTILITIES
+   ============================================================================ */
+const PRIMARY_TOUCH = window.matchMedia &&
+  window.matchMedia("(pointer: coarse)").matches &&
+  !window.matchMedia("(pointer: fine)").matches;
+
+const IS_IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+  (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+function isPhysLandscape(){
+  if (screen.orientation && screen.orientation.type) {
+    return screen.orientation.type.indexOf("landscape") !== -1;
+  }
+  if (typeof window.orientation === "number") {
+    return Math.abs(window.orientation) === 90;
+  }
+  return window.innerWidth > window.innerHeight;
+}
+
+function defaultState(){
+  return {
+    phase: "start", // start | test | submitting | done | recovery
+    firstName: "",
+    surname: "",
+    group: "",
+    attempt: 1,
+    startedAt: 0,
+    submittedAt: 0,
+    screen: 0, // 0..10
+    ans: {},
+    writing37: "",
+    writing38Option: "",
+    writing38: "",
+    audioStarted: { 1:false, 2:false, 3:false },
+    audioFinished: { 1:false, 2:false, 3:false },
+    screenMs: Array(11).fill(0),
+    screenEnteredAt: 0,
+    ac: {
+      blurCount: 0,
+      awaySeconds: 0,
+      pasteAttempts: 0,
+      copyAttempts: 0,
+      contextMenu: 0,
+      devtools: 0,
+      printAttempts: 0,
+      burstTyping: 0,
+      splitView: 0,
+      reloads: 0
+    }
+  };
+}
+
+let S = defaultState();
+let timerInterval = null;
+let warn15Shown = false;
+let warn5Shown = false;
+let awayStart = 0;
+let lastWinW = window.innerWidth;
+let lastPhysLand = isPhysLandscape();
+let activeAudioNum = null;
+let audioLastT = { 1:0, 2:0, 3:0 };
+let audioReady = { 1:false, 2:false, 3:false };
+let audioPlaying = { 1:false, 2:false, 3:false };
+let audioAllowPause = { 1:false, 2:false, 3:false };
+let preloadStarted = { 1:false, 2:false, 3:false };
+let inputLastLen = {};
+let lastSubmissionPayload = null;
+
+function esc(s){
+  return String(s == null ? "" : s)
+    .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+    .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+}
+
+function saveState(){
+  try { localStorage.setItem(CONFIG.STORE_PROG, JSON.stringify(S)); } catch(e){}
+}
+
+function fmtHMS(totalSec){
+  totalSec = Math.max(0, Math.floor(totalSec));
+  const h = Math.floor(totalSec / 3600);
+  const m = Math.floor((totalSec % 3600) / 60);
+  const s = totalSec % 60;
+  return String(h).padStart(2,"0") + ":" + String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+}
+
+function fmtMS(sec){
+  if (!isFinite(sec) || sec < 0) return "00:00";
+  const m = Math.floor(sec / 60);
+  const s = Math.floor(sec % 60);
+  return String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+}
+
+function fmtClock(ts){
+  const d = new Date(ts || Date.now());
+  return String(d.getHours()).padStart(2,"0") + ":" +
+         String(d.getMinutes()).padStart(2,"0") + ":" +
+         String(d.getSeconds()).padStart(2,"0");
+}
+
+/* Official FIPI / EGE Word Counter:
+   - Contractions (don't, I'm, it's) = 1 word
+   - Hyphenated words (well-known, twenty-five) = 1 word
+   - Numbers in digits (2026, 45%) = 1 word
+   - Standalone punctuation ( - , — , ... ) = 0 words */
+function countEgeWords(text){
+  if (!text) return 0;
+  const cleaned = text.replace(/[\u2018\u2019\u02BC]/g,"'").replace(/[\u2013\u2014]/g," — ");
+  const tokens = cleaned.trim().split(/\s+/);
+  let count = 0;
+  for (let i = 0; i < tokens.length; i++){
+    if (/[A-Za-zА-Яа-яЁё0-9]/.test(tokens[i])) count++;
+  }
+  return count;
+}
+
+function showToast(msg, isDanger){
+  const wrap = document.getElementById("toast-wrap");
+  const el = document.createElement("div");
+  el.className = "toast" + (isDanger ? " danger" : "");
+  const span = document.createElement("span");
+  span.textContent = msg;
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.textContent = "OK";
+  btn.onclick = () => el.remove();
+  el.appendChild(span);
+  el.appendChild(btn);
+  wrap.appendChild(el);
+  setTimeout(() => { if (el.parentNode) el.remove(); }, 10000);
+}
+
+/* Modal helper */
+let modalCallback = null;
+function openConfirm(title, body, okLabel, onOk){
+  document.getElementById("cm-title").textContent = title;
+  document.getElementById("cm-body").textContent = body;
+  document.getElementById("cm-ok").textContent = okLabel || "Continue";
+  modalCallback = onOk;
+  document.getElementById("confirm-modal").classList.add("open");
+}
+document.getElementById("cm-cancel").onclick = () => {
+  document.getElementById("confirm-modal").classList.remove("open");
+  modalCallback = null;
+};
+document.getElementById("cm-ok").onclick = () => {
+  document.getElementById("confirm-modal").classList.remove("open");
+  const cb = modalCallback;
+  modalCallback = null;
+  if (cb) cb();
+};
+
+/* ============================================================================
+   WATERMARK (VISUAL SHIELD)
+   ============================================================================ */
+function applyWatermark(){
+  const label = (S.surname + " " + S.firstName + " · " + S.group + " · #" + S.attempt).trim();
+  const safe = label.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  const svg =
+    `<svg xmlns="http://www.w3.org/2000/svg" width="340" height="220">` +
+    `<g stroke="rgba(47,42,33,0.035)" stroke-width="1">` +
+    `<line x1="0" y1="220" x2="340" y2="0"/><line x1="-170" y1="220" x2="170" y2="0"/><line x1="170" y1="220" x2="510" y2="0"/>` +
+    `</g>` +
+    `<text x="170" y="115" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="600" ` +
+    `fill="rgba(47,42,33,0.07)" transform="rotate(-24 170 115)">${safe}</text>` +
+    `</svg>`;
+  document.getElementById("wm-layer").style.backgroundImage =
+    `url("data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}")`;
+}
+
+/* ============================================================================
+   STAGGERED AUDIO ENGINE (3 SEPARATE TRACKS, 1 PLAY EACH — BUILT-IN 2x)
+   ============================================================================ */
+function getAud(num){ return document.getElementById("aud-" + num); }
+
+function ensureAudioLoaded(num){
+  if (preloadStarted[num]) return;
+  preloadStarted[num] = true;
+  const el = getAud(num);
+  el.preload = "auto";
+  el.src = CONFIG.AUDIO[num] + "?v=" + encodeURIComponent(CONFIG.ASSET_VERSION);
+  el.load();
+}
+
+function setupAudioListeners(){
+  [1,2,3].forEach(num => {
+    const el = getAud(num);
+
+    const markReady = () => {
+      audioReady[num] = true;
+      updatePlayerUI(num);
+    };
+    el.addEventListener("canplaythrough", markReady);
+    el.addEventListener("loadedmetadata", () => {
+      if (PRIMARY_TOUCH || IS_IOS) markReady();
+      updatePlayerUI(num);
+    });
+    el.addEventListener("canplay", () => {
+      if (PRIMARY_TOUCH || IS_IOS) markReady();
+    });
+
+    el.addEventListener("timeupdate", () => {
+      if (!el.seeking) audioLastT[num] = el.currentTime;
+      updatePlayerUI(num);
+    });
+
+    el.addEventListener("seeking", () => {
+      if (audioPlaying[num] && Math.abs(el.currentTime - audioLastT[num]) > 1.2) {
+        el.currentTime = audioLastT[num];
+      }
+    });
+
+    el.addEventListener("pause", () => {
+      if (audioPlaying[num] && !audioAllowPause[num] && !el.ended && S.phase === "test") {
+        el.play().catch(()=>{});
+      }
+    });
+
+    el.addEventListener("ended", () => {
+      audioPlaying[num] = false;
+      audioAllowPause[num] = true;
+      S.audioFinished[num] = true;
+      saveState();
+      updatePlayerUI(num);
+    });
+
+    el.addEventListener("error", () => {
+      audioReady[num] = false;
+      const st = document.getElementById("pl-status-" + num);
+      const retry = document.getElementById("pl-retry-" + num);
+      if (st){
+        st.textContent = "Failed to load audio. Check your connection and retry.";
+        st.className = "player-status err";
+      }
+      if (retry) retry.classList.remove("hidden");
+    });
+  });
+}
+
+function startTrack(num){
+  if (S.audioStarted[num] || S.audioFinished[num]) return;
+  const el = getAud(num);
+  if (!el.src) ensureAudioLoaded(num);
+  audioAllowPause[num] = false;
+  audioPlaying[num] = true;
+  activeAudioNum = num;
+  S.audioStarted[num] = true;
+  saveState();
+  updatePlayerUI(num);
+
+  // Staggered background preload of the next track once current track starts
+  if (num === 1) ensureAudioLoaded(2);
+  if (num === 2) ensureAudioLoaded(3);
+
+  const p = el.play();
+  if (p && typeof p.catch === "function"){
+    p.catch(() => {
+      // Allow retry if browser blocked playback
+      audioPlaying[num] = false;
+      S.audioStarted[num] = false;
+      saveState();
+      updatePlayerUI(num);
+      showToast("Playback could not start. Please tap 'Start Listening' again.", false);
+    });
+  }
+}
+
+function retryAudioLoad(num){
+  const el = getAud(num);
+  const retry = document.getElementById("pl-retry-" + num);
+  if (retry) retry.classList.add("hidden");
+  preloadStarted[num] = true;
+  audioReady[num] = false;
+  el.src = CONFIG.AUDIO[num] + "?v=" + encodeURIComponent(CONFIG.ASSET_VERSION) + "&r=" + Date.now();
+  el.load();
+  updatePlayerUI(num);
+}
+
+function stopAllAudio(){
+  [1,2,3].forEach(num => {
+    const el = getAud(num);
+    audioAllowPause[num] = true;
+    audioPlaying[num] = false;
+    try { el.pause(); el.currentTime = 0; } catch(e){}
+  });
+  activeAudioNum = null;
+}
+
+function updatePlayerUI(num){
+  const btn = document.getElementById("pl-btn-" + num);
+  const st = document.getElementById("pl-status-" + num);
+  const tm = document.getElementById("pl-time-" + num);
+  const bar = document.getElementById("pl-bar-" + num);
+  if (!btn || !st) return;
+
+  const el = getAud(num);
+  const dur = isFinite(el.duration) && el.duration > 0 ? el.duration : 0;
+  const cur = el.currentTime || 0;
+  if (tm) tm.textContent = fmtMS(cur) + (dur ? " / " + fmtMS(dur) : "");
+  if (bar) bar.style.width = dur ? Math.min(100, (cur / dur) * 100).toFixed(1) + "%" : (S.audioFinished[num] ? "100%" : "0%");
+
+  if (S.audioFinished[num]) {
+    btn.disabled = true;
+    btn.textContent = "Audio completed";
+    st.textContent = "Audio completed";
+    st.className = "player-status done";
+  } else if (audioPlaying[num]) {
+    btn.disabled = true;
+    btn.textContent = "Playing...";
+    st.textContent = "Playing... (both playbacks and all pauses are included)";
+    st.className = "player-status";
+  } else if (S.audioStarted[num]) {
+    // Reload happened after audio had already started
+    btn.disabled = true;
+    btn.textContent = "Audio unavailable (already started)";
+    st.textContent = "This recording was already started earlier and cannot be replayed.";
+    st.className = "player-status done";
+  } else if (audioReady[num] || PRIMARY_TOUCH || IS_IOS) {
+    btn.disabled = false;
+    btn.textContent = "Start Listening";
+    st.textContent = "Ready to play (both playbacks and all pauses are included)";
+    st.className = "player-status";
+  } else {
+    btn.disabled = true;
+    btn.textContent = "Loading audio...";
+    st.textContent = "Loading audio...";
+    st.className = "player-status";
+  }
+}
+
+/* ============================================================================
+   ANTI-CHEAT ENGINE (WEB v2.2 + iPad FIX + EGE 2.5s SOFT BLUR CALIBRATION)
+   ============================================================================ */
+function setupAntiCheat(){
+  const inTest = () => S.phase === "test";
+
+  const onLeave = () => {
+    if (!inTest()) return;
+    document.body.classList.add("blurred");
+    if (!awayStart) awayStart = Date.now();
+    // CRITICAL EGE RULE: Do NOT pause audio or reset the test!
+  };
+
+  const onReturn = () => {
+    if (!inTest()) return;
+    document.body.classList.remove("blurred");
+    if (awayStart) {
+      const elapsed = Date.now() - awayStart;
+      awayStart = 0;
+      if (elapsed > 2500) {
+        S.ac.blurCount++;
+        S.ac.awaySeconds += Math.round(elapsed / 1000);
+        saveState();
+        showToast(
+          `Warning: Tab/window switch detected (Violation #${S.ac.blurCount}). This has been logged and will be sent to your teacher.`,
+          true
+        );
+      }
+    }
+  };
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) onLeave(); else onReturn();
+  });
+
+  if (!PRIMARY_TOUCH) {
+    window.addEventListener("blur", onLeave);
+    window.addEventListener("focus", onReturn);
+  }
+
+  // Block & log paste, drop, copy, cut, dragstart, contextmenu
+  document.addEventListener("paste", e => {
+    if (!inTest()) return;
+    e.preventDefault();
+    S.ac.pasteAttempts++;
+    saveState();
+    showToast("Pasting text is disabled during the exam.", true);
+  });
+
+  document.addEventListener("beforeinput", e => {
+    if (!inTest()) return;
+    if (e.inputType && /insertFromPaste|insertFromDrop|insertFromYank/i.test(e.inputType)) {
+      e.preventDefault();
+      S.ac.pasteAttempts++;
+      saveState();
+      showToast("Pasting text is disabled during the exam.", true);
+    }
+  });
+
+  document.addEventListener("drop", e => {
+    if (!inTest()) return;
+    e.preventDefault();
+    S.ac.pasteAttempts++;
+    saveState();
+  });
+
+  document.addEventListener("dragstart", e => { if (inTest()) e.preventDefault(); });
+
+  ["copy","cut"].forEach(ev => {
+    document.addEventListener(ev, e => {
+      if (!inTest()) return;
+      e.preventDefault();
+      S.ac.copyAttempts++;
+      saveState();
+    });
+  });
+
+  document.addEventListener("contextmenu", e => {
+    if (!inTest()) return;
+    e.preventDefault();
+    S.ac.contextMenu++;
+    saveState();
+  });
+
+  document.addEventListener("keydown", e => {
+    if (!inTest()) return;
+    const k = (e.key || "").toLowerCase();
+    const mod = e.ctrlKey || e.metaKey;
+    if (e.key === "F12" || (mod && e.shiftKey && ["i","j","c"].includes(k))) {
+      e.preventDefault();
+      S.ac.devtools++;
+      saveState();
+    } else if (mod && ["u","s","p"].includes(k)) {
+      e.preventDefault();
+      if (k === "p") S.ac.printAttempts++;
+      saveState();
+    }
+  });
+
+  window.addEventListener("beforeprint", () => {
+    if (!inTest()) return;
+    S.ac.printAttempts++;
+    saveState();
+  });
+
+  // Split View / Window Narrowing with iPad Fix
+  window.addEventListener("orientationchange", () => {
+    setTimeout(() => {
+      lastPhysLand = isPhysLandscape();
+      lastWinW = window.innerWidth;
+    }, 350);
+  });
+
+  window.addEventListener("resize", () => {
+    if (!inTest()) return;
+    const nowLand = isPhysLandscape();
+    if (nowLand !== lastPhysLand) {
+      lastPhysLand = nowLand;
+      lastWinW = window.innerWidth;
+      return;
+    }
+    const curW = window.innerWidth;
+    if (Math.abs(curW - lastWinW) < 20) return; // iPad keyboard fix
+    const physW = nowLand ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
+    if (physW > 0 && curW < physW * 0.72 && curW < lastWinW - 60) {
+      S.ac.splitView++;
+      saveState();
+    }
+    lastWinW = curW;
+
+    // Desktop DevTools heuristic
+    if (!PRIMARY_TOUCH) {
+      const dw = window.outerWidth - window.innerWidth;
+      const dh = window.outerHeight - window.innerHeight;
+      if (dw > 170 || dh > 170) {
+        S.ac.devtools++;
+        saveState();
+      }
+    }
+  });
+}
+
+function trackBurstTyping(key, val){
+  if (PRIMARY_TOUCH || S.phase !== "test") return;
+  const prev = inputLastLen[key] || 0;
+  const cur = val.length;
+  if (cur - prev >= 8) {
+    S.ac.burstTyping++;
+    saveState();
+  }
+  inputLastLen[key] = cur;
+}
+
+/* Build plain Russian integrity score report (Web v2.2 / v2.3 format) */
+function buildIntegrityReport(){
+  const ac = S.ac;
+  const flags = [];
+  if (ac.blurCount > 0) {
+    flags.push(`• Уход со вкладки / переключение окна (>2,5 с): ${ac.blurCount} раз(а), всего ~${ac.awaySeconds} с`);
+  }
+  if (ac.pasteAttempts > 0) {
+    flags.push(`• Попытка вставить скопированный текст: ${ac.pasteAttempts} раз(а)`);
+  }
+  if (ac.copyAttempts > 0) {
+    flags.push(`• Попытка скопировать или вырезать текст: ${ac.copyAttempts} раз(а)`);
+  }
+  if (ac.contextMenu > 0) {
+    flags.push(`• Вызов контекстного меню: ${ac.contextMenu} раз(а)`);
+  }
+  if (ac.devtools > 0) {
+    flags.push(`• Попытка открыть инструменты разработчика: ${ac.devtools} раз(а)`);
+  }
+  if (ac.printAttempts > 0) {
+    flags.push(`• Попытка распечатать страницу: ${ac.printAttempts} раз(а)`);
+  }
+  if (ac.splitView > 0) {
+    flags.push(`• Сильное сужение окна / режим разделённого экрана: ${ac.splitView} раз(а)`);
+  }
+  if (ac.burstTyping > 0) {
+    flags.push(`• Подозрительно мгновенный ввод фрагмента текста: ${ac.burstTyping} раз(а)`);
+  }
+  if (ac.reloads >= 2) {
+    flags.push(`• Многократное обновление страницы во время экзамена: ${ac.reloads} раз(а)`);
+  }
+
+  let totalEvents = ac.blurCount + ac.pasteAttempts + ac.copyAttempts + ac.devtools +
+                    ac.printAttempts + ac.splitView + ac.burstTyping + (ac.reloads >= 2 ? 1 : 0);
+  if (flags.length > 0 && totalEvents === 0) totalEvents = flags.length;
+
+  let verdict = "Чисто";
+  if (totalEvents >= 3) verdict = `Высокий риск (${totalEvents})`;
+  else if (totalEvents >= 1) verdict = `Есть мелкие замечания (${totalEvents})`;
+
+  const lines = [];
+  lines.push("ИТОГ: " + verdict);
+
+  if (flags.length > 0) {
+    lines.push("");
+    lines.push("ЧТО ПОДОЗРИТЕЛЬНОГО ДЕЛАЛ УЧЕНИК:");
+    flags.forEach(f => lines.push(f));
+  }
+  if (ac.reloads === 1) {
+    lines.push("");
+    lines.push("Примечание: страница обновлялась 1 раз (без замечания).");
+  }
+
+  const endTs = S.submittedAt || Date.now();
+  const durSec = Math.max(0, Math.round((endTs - (S.startedAt || endTs)) / 1000));
+  const durM = Math.floor(durSec / 60);
+  const durS = durSec % 60;
+
+  lines.push("");
+  lines.push(`Время: ${fmtClock(S.startedAt)} — ${fmtClock(endTs)} (${durM} мин ${durS} с)`);
+
+  const screenParts = SCREEN_NAMES.map((nm, idx) => {
+    const sec = Math.round((S.screenMs[idx] || 0) / 1000);
+    const m = Math.floor(sec / 60);
+    const s = sec % 60;
+    return `${nm} — ${m > 0 ? m + "м " : ""}${s}с`;
+  });
+  lines.push("По заданиям: " + screenParts.join(", "));
+  lines.push(`Устройство: ${PRIMARY_TOUCH ? "Планшет / телефон" : "ПК / ноутбук"} · Попытка №${S.attempt}`);
+
+  return lines.join("\n");
+}
+
+/* ============================================================================
+   TIMER (190 MINUTES PERSISTENT)
+   ============================================================================ */
+function startTimer(){
+  stopTimer();
+  const tick = () => {
+    if (S.phase !== "test") return;
+    const totalSec = CONFIG.DURATION_MIN * 60;
+    const elapsedSec = Math.floor((Date.now() - S.startedAt) / 1000);
+    const left = Math.max(0, totalSec - elapsedSec);
+    const el = document.getElementById("tb-timer");
+    if (el) {
+      el.textContent = fmtHMS(left);
+      el.classList.remove("warn","danger");
+      if (left <= 300) el.classList.add("danger");
+      else if (left <= 900) el.classList.add("warn");
+    }
+    if (left <= 900 && !warn15Shown && left > 300) {
+      warn15Shown = true;
+      showToast("15 minutes remaining. Please review your answers and writing tasks.", false);
+    }
+    if (left <= 300 && !warn5Shown && left > 0) {
+      warn5Shown = true;
+      showToast("5 minutes remaining! Your exam will be submitted automatically when the timer reaches 00:00:00.", true);
+    }
+    if (left <= 0) {
+      stopTimer();
+      showToast("Exam time has expired. Submitting your answers automatically...", true);
+      submitExam(true);
+    }
+  };
+  tick();
+  timerInterval = setInterval(tick, 1000);
+}
+
+function stopTimer(){
+  if (timerInterval){ clearInterval(timerInterval); timerInterval = null; }
+}
+
+function recordCurrentScreenTime(){
+  if (S.screenEnteredAt && S.screen >= 0 && S.screen < 11) {
+    S.screenMs[S.screen] = (S.screenMs[S.screen] || 0) + (Date.now() - S.screenEnteredAt);
+  }
+  S.screenEnteredAt = Date.now();
+}
+
+/* ============================================================================
+   SUBMISSION ENGINE (POST + 1-15s JITTER + RETRY + EMERGENCY RECOVERY)
+   ============================================================================ */
+function buildPayload(){
+  const cleanAns = {};
+  OBJECTIVE_IDS.forEach(id => {
+    let v = S.ans[id] == null ? "" : String(S.ans[id]);
+    if (GRAMMAR_IDS.includes(id)) {
+      v = v.replace(/\s+/g, "").toUpperCase();
+    } else {
+      v = v.trim();
+    }
+    if (v !== "") cleanAns[id] = v;
+  });
+
+  const zkvJson = JSON.stringify({
+    zkv: 1,
+    test: CONFIG.TEST_TITLE,
+    ans: cleanAns
+  });
+
+  const w38Opt = S.writing38Option || "Не выбрано";
+  const integrityText = buildIntegrityReport();
+
+  return {
+    firstName: S.firstName,
+    surname: S.surname,
+    group: S.group,
+    testScore: "Ожидает проверки",
+    testErrors: zkvJson,
+    integrity: integrityText,
+    writing37: S.writing37 || "",
+    writing38Option: w38Opt,
+    writing38: S.writing38 || ""
+  };
+}
+
+function buildBackupText(p){
+  return [
+    "=== RUSSIAN UNIFIED STATE EXAM IN ENGLISH — BACKUP ===",
+    "Name: " + p.firstName,
+    "Surname: " + p.surname,
+    "Group: " + p.group,
+    "Test: " + CONFIG.TEST_TITLE,
+    "",
+    "--- ANSWERS_JSON_START ---",
+    p.testErrors,
+    "--- ANSWERS_JSON_END ---",
+    "",
+    "--- WRITING_37_START ---",
+    p.writing37,
+    "--- WRITING_37_END ---",
+    "",
+    "--- WRITING_38_OPTION ---",
+    p.writing38Option,
+    "--- WRITING_38_START ---",
+    p.writing38,
+    "--- WRITING_38_END ---",
+    "",
+    "--- INTEGRITY_START ---",
+    p.integrity,
+    "--- INTEGRITY_END ---"
+  ].join("\n");
+}
+
+function buildFormParams(p){
+  const params = new URLSearchParams();
+  params.append(CONFIG.ENTRY.firstName,       p.firstName);
+  params.append(CONFIG.ENTRY.surname,         p.surname);
+  params.append(CONFIG.ENTRY.group,           p.group);
+  params.append(CONFIG.ENTRY.testScore,       p.testScore);
+  params.append(CONFIG.ENTRY.testErrors,      p.testErrors);
+  params.append(CONFIG.ENTRY.integrity,       p.integrity);
+  params.append(CONFIG.ENTRY.writing37,       p.writing37);
+  params.append(CONFIG.ENTRY.writing38Option, p.writing38Option);
+  params.append(CONFIG.ENTRY.writing38,       p.writing38);
+  return params;
+}
+
+function postViaHiddenForm(p){
+  try {
+    const form = document.createElement("form");
+    form.method = "POST";
+    form.action = CONFIG.FORM_ACTION;
+    form.target = "gfsink";
+    form.style.display = "none";
+    const map = [
+      [CONFIG.ENTRY.firstName,       p.firstName],
+      [CONFIG.ENTRY.surname,         p.surname],
+      [CONFIG.ENTRY.group,           p.group],
+      [CONFIG.ENTRY.testScore,       p.testScore],
+      [CONFIG.ENTRY.testErrors,      p.testErrors],
+      [CONFIG.ENTRY.integrity,       p.integrity],
+      [CONFIG.ENTRY.writing37,       p.writing37],
+      [CONFIG.ENTRY.writing38Option, p.writing38Option],
+      [CONFIG.ENTRY.writing38,       p.writing38]
+    ];
+    map.forEach(([k,v]) => {
+      const ta = document.createElement("textarea");
+      ta.name = k;
+      ta.value = v;
+      form.appendChild(ta);
+    });
+    document.body.appendChild(form);
+    form.submit();
+    setTimeout(() => { if (form.parentNode) form.remove(); }, 4000);
+    return true;
+  } catch(e){
+    return false;
+  }
+}
+
+async function deliverPayload(p, useJitter){
+  if (useJitter) {
+    const jitterMs = Math.floor(Math.random() * 14000) + 1000; // 1–15s jitter for 200+ concurrent users
+    await new Promise(r => setTimeout(r, jitterMs));
+  }
+
+  const body = buildFormParams(p).toString();
+  const opts = {
+    method: "POST",
+    mode: "no-cors",
+    headers: { "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" },
+    body: body
+  };
+
+  // Route 1: primary POST fetch
+  try {
+    await fetch(CONFIG.FORM_ACTION, opts);
+    return true;
+  } catch(err1) {
+    // Pause 1.5s then Route 2: retry POST fetch
+    await new Promise(r => setTimeout(r, 1500));
+    try {
+      await fetch(CONFIG.FORM_ACTION, opts);
+      return true;
+    } catch(err2) {
+      // Route 3: hidden POST form into iframe if browser reports online, else show recovery
+      if (navigator.onLine && postViaHiddenForm(p)) {
+        // Still show recovery only if offline; since fetch failed twice, network is unstable -> show recovery so student can download backup or retry!
+        return false;
+      }
+      return false;
+    }
+  }
+}
+
+async function submitExam(isAuto){
+  if (S.phase === "submitting" || S.phase === "done") return;
+  recordCurrentScreenTime();
+  stopAllAudio();
+  stopTimer();
+  S.submittedAt = Date.now();
+  S.phase = "submitting";
+  document.body.classList.remove("testing","blurred");
+  saveState();
+  renderSubmitting(isAuto);
+
+  lastSubmissionPayload = buildPayload();
+  const ok = await deliverPayload(lastSubmissionPayload, true);
+
+  if (ok) {
+    S.phase = "done";
+    try {
+      localStorage.setItem(CONFIG.STORE_DONE, JSON.stringify({
+        name: S.firstName + " " + S.surname,
+        group: S.group,
+        submittedAt: S.submittedAt
+      }));
+      localStorage.removeItem(CONFIG.STORE_PROG);
+    } catch(e){}
+    renderDone();
+  } else {
+    S.phase = "recovery";
+    saveState();
+    renderRecovery();
+  }
+}
+
+/* ============================================================================
+   RENDERERS
+   ============================================================================ */
+const app = document.getElementById("app");
+
+function renderStart(){
+  document.body.classList.remove("testing","blurred");
+  app.className = "narrow";
+  app.innerHTML = `
+    <h1 class="page-title">${esc(CONFIG.TEST_TITLE)}</h1>
+    <p class="page-sub">11 exercises · ${CONFIG.DURATION_MIN} minutes</p>
+
+    <div class="card">
+      <ul class="rules-list">
+        <li>You have <strong>${CONFIG.DURATION_MIN} minutes</strong>. The timer starts when you press Start and keeps running if you reload the page.</li>
+        <li>Each Listening track plays <strong>once</strong> (both playbacks and all official exam pauses are already included inside the recording — no pause, rewind, or replay). Do not reload the page while audio is playing.</li>
+        <li>Once you move on to the next exercise, you <strong>cannot go back</strong>.</li>
+        <li><strong>Spelling is marked strictly</strong> — letter case and spaces do not affect your score, but <strong>contracted forms (with an apostrophe) are not accepted</strong> in Tasks 19–29. Write all verb forms in full.</li>
+        <li>Your answers are saved automatically. You have <strong>one attempt</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="field">
+        <label for="in-fn">First name</label>
+        <input id="in-fn" type="text" value="${esc(S.firstName)}" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" data-gramm="false" data-enable-grammarly="false" data-lt-active="false">
+      </div>
+      <div class="field">
+        <label for="in-sn">Surname</label>
+        <input id="in-sn" type="text" value="${esc(S.surname)}" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" data-gramm="false" data-enable-grammarly="false" data-lt-active="false">
+      </div>
+      <div class="field">
+        <label for="in-gr">Group</label>
+        <input id="in-gr" type="text" value="${esc(S.group)}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-gramm="false" data-enable-grammarly="false" data-lt-active="false">
+      </div>
+
+      <div class="info-strip">
+        Your name, group and answers are sent to your teacher for assessment.
+      </div>
+
+      <button type="button" class="btn btn-primary btn-full" id="btn-start">Start the test</button>
+    </div>
+  `;
+
+  document.getElementById("btn-start").onclick = () => {
+    const fn = document.getElementById("in-fn").value.trim();
+    const sn = document.getElementById("in-sn").value.trim();
+    const gr = document.getElementById("in-gr").value.trim();
+    if (!fn || !sn || !gr) {
+      showToast("Please fill in your First name, Surname, and Group before starting.", true);
+      return;
+    }
+    let att = 1;
+    try {
+      att = (parseInt(localStorage.getItem(CONFIG.STORE_ATT) || "0", 10) || 0) + 1;
+      localStorage.setItem(CONFIG.STORE_ATT, String(att));
+    } catch(e){}
+
+    S = defaultState();
+    S.phase = "test";
+    S.firstName = fn;
+    S.surname = sn;
+    S.group = gr;
+    S.attempt = att;
+    S.startedAt = Date.now();
+    S.screenEnteredAt = Date.now();
+    S.screen = 0;
+    saveState();
+
+    document.body.classList.add("testing");
+    applyWatermark();
+    startTimer();
+    renderScreen();
+    window.scrollTo(0, 0);
+  };
+}
+
+function renderPlayerHTML(num, label){
+  return `
+    <div class="player-box">
+      <div class="player-top">
+        <span class="player-status" id="pl-status-${num}">Loading audio...</span>
+        <span class="player-time" id="pl-time-${num}">00:00</span>
+      </div>
+      <div class="prog-track"><div class="prog-fill" id="pl-bar-${num}"></div></div>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px">
+        <button type="button" class="btn btn-primary" id="pl-btn-${num}">Loading audio...</button>
+        <button type="button" class="btn btn-secondary hidden" id="pl-retry-${num}">Retry Audio Load</button>
+      </div>
+      <p class="player-note">${esc(label)} · Your answers are saved automatically on this page (ignore the recording's instruction about a paper answer sheet). Do not reload the page while the recording is playing.</p>
+    </div>
+  `;
+}
+
+function bindPlayerEvents(num){
+  ensureAudioLoaded(num);
+  // Safety fallback: if desktop browser hasn't fired canplaythrough within 4s but metadata/network is slow, enable button on click
+  setTimeout(() => {
+    if (!audioReady[num] && !S.audioStarted[num] && !S.audioFinished[num]) {
+      audioReady[num] = true;
+      updatePlayerUI(num);
+    }
+  }, 4000);
+
+  const btn = document.getElementById("pl-btn-" + num);
+  const retry = document.getElementById("pl-retry-" + num);
+  if (btn) btn.onclick = () => startTrack(num);
+  if (retry) retry.onclick = () => retryAudioLoad(num);
+  updatePlayerUI(num);
+}
+
+/* Helper to count unanswered items on current screen */
+function getUnansweredCount(screenIdx){
+  if (screenIdx === 0) return ["1A","1B","1C","1D","1E","1F"].filter(id => !S.ans[id]).length;
+  if (screenIdx === 1) return ["2A","2B","2C","2D","2E","2F","2G"].filter(id => !S.ans[id]).length;
+  if (screenIdx === 2) return ["3","4","5","6","7","8","9"].filter(id => !S.ans[id]).length;
+  if (screenIdx === 3) return ["10A","10B","10C","10D","10E","10F","10G"].filter(id => !S.ans[id]).length;
+  if (screenIdx === 4) return ["11A","11B","11C","11D","11E","11F"].filter(id => !S.ans[id]).length;
+  if (screenIdx === 5) return ["12","13","14","15","16","17","18"].filter(id => !S.ans[id]).length;
+  if (screenIdx === 6) return ["19","20","21","22","23","24"].filter(id => !(S.ans[id]||"").trim()).length;
+  if (screenIdx === 7) return ["25","26","27","28","29"].filter(id => !(S.ans[id]||"").trim()).length;
+  if (screenIdx === 8) return ["30","31","32","33","34","35","36"].filter(id => !S.ans[id]).length;
+  if (screenIdx === 9) return (S.writing37 || "").trim() ? 0 : 1;
+  if (screenIdx === 10) return (S.writing38 || "").trim() ? 0 : 1;
+  return 0;
+}
+
+function handleNext(){
+  const idx = S.screen;
+  const isAudioRunning = (idx === 0 && audioPlaying[1]) ||
+                         (idx === 1 && audioPlaying[2]) ||
+                         (idx === 2 && audioPlaying[3]);
+  const missing = getUnansweredCount(idx);
+
+  if (idx === 10) {
+    let msg = "Once you submit, you cannot change your answers.";
+    if (!S.writing38Option || !(S.writing38 || "").trim()) {
+      msg = "Task 38 is incomplete or no option (38.1 / 38.2) is selected. Are you sure you want to finish and submit the exam now?";
+    }
+    openConfirm("Finish and submit the exam?", msg, "Finish and submit", () => submitExam(false));
+    return;
+  }
+
+  let title = "Move to the next exercise?";
+  let body = "Once you move on, you cannot go back to this exercise.";
+  if (isAudioRunning) {
+    title = "Audio is still playing!";
+    body = "The Listening recording has not finished yet. If you continue now, the audio will stop and you cannot return. Are you sure you want to proceed?";
+  } else if (missing > 0) {
+    title = "Unanswered items remaining";
+    body = `You have ${missing} unanswered item(s) on this screen. Once you move on, you cannot go back. Continue anyway?`;
+  }
+
+  openConfirm(title, body, "Next exercise →", () => {
+    stopAllAudio();
+    recordCurrentScreenTime();
+    S.screen = idx + 1;
+    saveState();
+    renderScreen();
+    window.scrollTo(0, 0);
+  });
+}
+
+function renderNavFooter(){
+  const isLast = S.screen === 10;
+  return `
+    <div class="nav-footer">
+      <button type="button" class="btn btn-primary" id="btn-next">
+        ${isLast ? "Finish and submit" : "Next exercise →"}
+      </button>
+    </div>
+  `;
+}
+
+function getDuplicates(ids){
+  const counts = {};
+  ids.forEach(id => {
+    const v = S.ans[id];
+    if (v) counts[v] = (counts[v] || 0) + 1;
+  });
+  return counts;
+}
+
+function renderScreen(){
+  document.body.classList.add("testing");
+  document.getElementById("tb-step").textContent = `Exercise ${S.screen + 1} of 11`;
+
+  // Wide layout for split screens (5: Reading 12-18, 8: Lexical 30-36, 10: Writing 38)
+  const isWide = [5, 8, 10].includes(S.screen);
+  app.className = isWide ? "" : "narrow";
+
+  // Trigger staggered preload on entry to Listening screens
+  if (S.screen === 0) ensureAudioLoaded(1);
+  if (S.screen === 1) ensureAudioLoaded(2);
+  if (S.screen === 2) ensureAudioLoaded(3);
+
+  let html = "";
+  if (S.screen === 0) html = screen0_Listening1();
+  else if (S.screen === 1) html = screen1_Listening2();
+  else if (S.screen === 2) html = screen2_Listening3_9();
+  else if (S.screen === 3) html = screen3_Reading10();
+  else if (S.screen === 4) html = screen4_Reading11();
+  else if (S.screen === 5) html = screen5_Reading12_18();
+  else if (S.screen === 6) html = screen6_Grammar19_24();
+  else if (S.screen === 7) html = screen7_WordForm25_29();
+  else if (S.screen === 8) html = screen8_Lexical30_36();
+  else if (S.screen === 9) html = screen9_Writing37();
+  else if (S.screen === 10) html = screen10_Writing38();
+
+  app.innerHTML = html + renderNavFooter();
+  document.getElementById("btn-next").onclick = handleNext;
+
+  bindScreenEvents();
+}
+
+/* ---------------- SCREEN 0: LISTENING TASK 1 ---------------- */
+function screen0_Listening1(){
+  const ids = ["1A","1B","1C","1D","1E","1F"];
+  const letters = ["A","B","C","D","E","F"];
+  const dups = getDuplicates(ids);
+
+  const stmts = TASK1_STATEMENTS.map(s => {
+    const idx = s.indexOf(".");
+    return `<div class="stmt-item"><span class="stmt-num">${s.slice(0, idx+1)}</span>${esc(s.slice(idx+1))}</div>`;
+  }).join("");
+
+  const rows = letters.map((L, i) => {
+    const id = ids[i];
+    const cur = S.ans[id] || "";
+    const pills = [1,2,3,4,5,6,7].map(n => {
+      const sn = String(n);
+      const act = cur === sn ? " active" : "";
+      const dup = cur === sn && dups[sn] > 1 ? " dup" : "";
+      return `<button type="button" class="pill-btn${act}${dup}" data-id="${id}" data-val="${sn}">${sn}</button>`;
+    }).join("");
+    return `<div class="match-row"><div class="match-label">Speaker ${L}</div><div class="pill-group">${pills}</div></div>`;
+  }).join("");
+
+  const tableCells = ids.map(id => {
+    const v = S.ans[id] || "—";
+    const isDup = v !== "—" && dups[v] > 1;
+    return `<td class="${isDup ? "dup-cell" : ""}">${esc(v)}</td>`;
+  }).join("");
+
+  return `
+    <div class="card">
+      <div class="sec-badge">Раздел 1. Аудирование</div>
+      <h2 class="ex-title">Задание 1</h2>
+      <div class="ru-rubric">
+        Вы услышите 6 высказываний. Установите соответствие между высказываниями каждого говорящего <strong>A–F</strong> и утверждениями, данными в списке <strong>1–7</strong>. Используйте каждое утверждение, обозначенное соответствующей цифрой, <strong>только один раз</strong>. В задании есть <strong>одно лишнее утверждение</strong>. Вы услышите запись дважды.
+      </div>
+      ${renderPlayerHTML(1, "Track 1 (Task 1)")}
+      <div class="stmt-list">${stmts}</div>
+      <div id="match-area">${rows}</div>
+      <table class="ege-table">
+        <thead><tr><th>Говорящий</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr></thead>
+        <tbody><tr><th>Утверждение</th>${tableCells}</tr></tbody>
+      </table>
+    </div>
+  `;
+}
+
+/* ---------------- SCREEN 1: LISTENING TASK 2 ---------------- */
+function screen1_Listening2(){
+  const labels = ["1 — True", "2 — False", "3 — Not stated"];
+  const items = TASK2_STATEMENTS.map(st => {
+    const cur = S.ans[st.id] || "";
+    const btns = [1,2,3].map(n => {
+      const sn = String(n);
+      return `<button type="button" class="pill-btn${cur === sn ? " active" : ""}" data-id="${st.id}" data-val="${sn}">${labels[n-1]}</button>`;
+    }).join("");
+    return `
+      <div class="tfn-card">
+        <div class="tfn-text"><strong>${st.letter}.</strong>${esc(st.text)}</div>
+        <div class="pill-group">${btns}</div>
+      </div>
+    `;
+  }).join("");
+
+  const cells = TASK2_STATEMENTS.map(st => `<td>${esc(S.ans[st.id] || "—")}</td>`).join("");
+
+  return `
+    <div class="card">
+      <div class="sec-badge">Раздел 1. Аудирование</div>
+      <h2 class="ex-title">Задание 2</h2>
+      <div class="ru-rubric">
+        Вы услышите диалог. Определите, какие из приведённых утверждений <strong>A–G</strong> соответствуют содержанию текста (<strong>1 — True</strong>), какие не соответствуют (<strong>2 — False</strong>) и о чём в тексте не сказано, то есть на основании текста нельзя дать ни положительного, ни отрицательного ответа (<strong>3 — Not stated</strong>). Вы услышите запись дважды.
+      </div>
+      ${renderPlayerHTML(2, "Track 2 (Task 2)")}
+      ${items}
+      <table class="ege-table">
+        <thead><tr><th>Утверждение</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr></thead>
+        <tbody><tr><th>Ответ</th>${cells}</tr></tbody>
+      </table>
+    </div>
+  `;
+}
+
+/* ---------------- SCREEN 2: LISTENING TASKS 3–9 ---------------- */
+function screen2_Listening3_9(){
+  const qs = TASK3_9.map(item => {
+    const cur = S.ans[item.id] || "";
+    const opts = item.opts.map((txt, idx) => {
+      const val = String(idx + 1);
+      return `
+        <button type="button" class="mcq-opt${cur === val ? " active" : ""}" data-id="${item.id}" data-val="${val}">
+          <span class="mcq-opt-idx">${val})</span>
+          <span>${esc(txt)}</span>
+        </button>
+      `;
+    }).join("");
+    return `
+      <div class="mcq-card">
+        <div class="mcq-q"><span class="mcq-num">${item.id}</span>${esc(item.q)}</div>
+        <div>${opts}</div>
+      </div>
+    `;
+  }).join("");
+
+  return `
+    <div class="card">
+      <div class="sec-badge">Раздел 1. Аудирование</div>
+      <h2 class="ex-title">Задания 3–9</h2>
+      <div class="ru-rubric">
+        Вы услышите интервью. В заданиях <strong>3–9</strong> выберите цифру <strong>1, 2 или 3</strong>, соответствующую выбранному Вами варианту ответа. Вы услышите запись дважды.
+      </div>
+      ${renderPlayerHTML(3, "Track 3 (Tasks 3–9)")}
+      ${qs}
+    </div>
+  `;
+}
+
+/* ---------------- SCREEN 3: READING TASK 10 ---------------- */
+function screen3_Reading10(){
+  const ids = TASK10_TEXTS.map(t => t.id);
+  const dups = getDuplicates(ids);
+
+  const headings = TASK10_HEADINGS.map(h => {
+    const idx = h.indexOf(".");
+    return `<div class="stmt-item"><span class="stmt-num">${h.slice(0, idx+1)}</span>${esc(h.slice(idx+1))}</div>`;
+  }).join("");
+
+  const cards = TASK10_TEXTS.map(t => {
+    const cur = S.ans[t.id] || "";
+    const pills = [1,2,3,4,5,6,7,8].map(n => {
+      const sn = String(n);
+      const act = cur === sn ? " active" : "";
+      const dup = cur === sn && dups[sn] > 1 ? " dup" : "";
+      return `<button type="button" class="pill-btn${act}${dup}" data-id="${t.id}" data-val="${sn}">${sn}</button>`;
+    }).join("");
+    return `
+      <div class="text-card">
+        <div class="passage" style="margin-bottom:12px"><span class="text-letter">${t.letter}</span>${esc(t.text)}</div>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+          <span style="font-size:13.5px;font-weight:700;color:var(--muted)">Heading for ${t.letter}:</span>
+          <div class="pill-group">${pills}</div>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  const cells = ids.map(id => {
+    const v = S.ans[id] || "—";
+    const isDup = v !== "—" && dups[v] > 1;
+    return `<td class="${isDup ? "dup-cell" : ""}">${esc(v)}</td>`;
+  }).join("");
+
+  return `
+    <div class="card">
+      <div class="sec-badge">Раздел 2. Чтение</div>
+      <h2 class="ex-title">Задание 10</h2>
+      <div class="ru-rubric">
+        Установите соответствие между текстами <strong>A–G</strong> и заголовками <strong>1–8</strong>. Используйте каждую цифру <strong>только один раз</strong>. В задании <strong>один заголовок лишний</strong>.
+      </div>
+      <div class="stmt-list">${headings}</div>
+      ${cards}
+      <table class="ege-table">
+        <thead><tr><th>Текст</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr></thead>
+        <tbody><tr><th>Заголовок</th>${cells}</tr></tbody>
+      </table>
+    </div>
+  `;
+}
+
+/* ---------------- SCREEN 4: READING TASK 11 ---------------- */
+function screen4_Reading11(){
+  const ids = ["11A","11B","11C","11D","11E","11F"];
+  const letters = ["A","B","C","D","E","F"];
+  const dups = getDuplicates(ids);
+
+  const gBadge = (L) => {
+    const v = S.ans["11" + L];
+    return `<span class="gap-badge${v ? " filled" : ""}">[ ${L}${v ? " → " + v : ""} ]</span>`;
+  };
+
+  const frags = TASK11_FRAGMENTS.map(f => {
+    const idx = f.indexOf(".");
+    return `<div class="stmt-item"><span class="stmt-num">${f.slice(0, idx+1)}</span>${esc(f.slice(idx+1))}</div>`;
+  }).join("");
+
+  const rows = letters.map((L, i) => {
+    const id = ids[i];
+    const cur = S.ans[id] || "";
+    const pills = [1,2,3,4,5,6,7].map(n => {
+      const sn = String(n);
+      const act = cur === sn ? " active" : "";
+      const dup = cur === sn && dups[sn] > 1 ? " dup" : "";
+      return `<button type="button" class="pill-btn${act}${dup}" data-id="${id}" data-val="${sn}">${sn}</button>`;
+    }).join("");
+    return `<div class="match-row"><div class="match-label">Gap ${L}</div><div class="pill-group">${pills}</div></div>`;
+  }).join("");
+
+  const cells = ids.map(id => {
+    const v = S.ans[id] || "—";
+    const isDup = v !== "—" && dups[v] > 1;
+    return `<td class="${isDup ? "dup-cell" : ""}">${esc(v)}</td>`;
+  }).join("");
+
+  return `
+    <div class="card">
+      <div class="sec-badge">Раздел 2. Чтение</div>
+      <h2 class="ex-title">Задание 11</h2>
+      <div class="ru-rubric">
+        Прочитайте текст и заполните пропуски <strong>A–F</strong> частями предложений, обозначенными цифрами <strong>1–7</strong>. <strong>Одна из частей в списке 1–7 лишняя.</strong>
+      </div>
+
+      <div class="text-card passage">
+        <h3>Farming Under the Streets of London</h3>
+        <p>Thirty-three metres beneath the busy streets of Clapham, in south London, lies a network of tunnels created during the Second World War. Dug as deep-level air-raid shelters, the concrete passages ${gBadge("A")} eight thousand residents during heavy bombing raids. Once the war ended, however, the underground chambers sat empty and largely forgotten for nearly seventy years.</p>
+        <p>That changed in 2015, when two entrepreneurs saw an unusual opportunity in the abandoned space. Instead of turning the tunnels into a museum or storage centre, they transformed them into the world's first underground hydroponic farm. Without soil or natural sunlight, rows of salad leaves and herbs now grow under pink LED lamps ${gBadge("B")} the exact wavelengths plants need for photosynthesis.</p>
+        <p>Growing crops underground might sound impractical, yet this controlled environment offers clear advantages. Because the tunnels stay at a steady temperature all year round, farmers can harvest fresh greens ${gBadge("C")} outside in London. Water is recycled through a closed loop, using roughly 70 per cent less water than traditional farming. Moreover, the sealed space keeps insects out naturally, ${gBadge("D")}.</p>
+        <p>Another major benefit is distance — or the lack of it. While British supermarket salad is often flown in from southern Europe during winter, produce from the Clapham tunnels ${gBadge("E")} being picked. Powered by renewable electricity and free of long-distance transport, the underground farm shows ${gBadge("F")}.</p>
+      </div>
+
+      <div class="stmt-list">${frags}</div>
+      ${rows}
+
+      <table class="ege-table">
+        <thead><tr><th>Пропуск</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr></thead>
+        <tbody><tr><th>Часть предложения</th>${cells}</tr></tbody>
+      </table>
+    </div>
+  `;
+}
+
+/* ---------------- SCREEN 5: READING TASKS 12–18 ---------------- */
+function screen5_Reading12_18(){
+  const paras = TASK12_18_PARAGRAPHS.map(p => `<p>${esc(p)}</p>`).join("");
+  const qs = TASK12_18.map(item => {
+    const cur = S.ans[item.id] || "";
+    const opts = item.opts.map((txt, idx) => {
+      const val = String(idx + 1);
+      return `
+        <button type="button" class="mcq-opt${cur === val ? " active" : ""}" data-id="${item.id}" data-val="${val}">
+          <span class="mcq-opt-idx">${val})</span>
+          <span>${esc(txt)}</span>
+        </button>
+      `;
+    }).join("");
+    return `
+      <div class="mcq-card">
+        <div class="mcq-q"><span class="mcq-num">${item.id}</span>${item.q}</div>
+        <div>${opts}</div>
+      </div>
+    `;
+  }).join("");
+
+  return `
+    <div class="card">
+      <div class="sec-badge">Раздел 2. Чтение</div>
+      <h2 class="ex-title">Задания 12–18</h2>
+      <div class="ru-rubric">
+        Прочитайте текст и выполните задания <strong>12–18</strong>. В каждом задании выберите цифру <strong>1, 2, 3 или 4</strong>, соответствующую выбранному Вами варианту ответа.
+      </div>
+      <div class="split-grid">
+        <div class="text-card passage sticky-pane">
+          <h3>Seven Days on the North Atlantic</h3>
+          ${paras}
+        </div>
+        <div>${qs}</div>
+      </div>
+    </div>
+  `;
+}
+
+/* ---------------- SCREEN 6: GRAMMAR TASKS 19–24 ---------------- */
+function screen6_Grammar19_24(){
+  const blocks = TASK19_24.map(grp => {
+    const rows = grp.items.map(it => `
+      <div class="gram-block">
+        <div class="gram-header">
+          <span class="gram-num">Задание ${it.id}</span>
+          <span class="base-word">${esc(it.base)}</span>
+        </div>
+        <div class="gram-text">${esc(it.before)}<span class="gap-badge">${it.id}</span>${esc(it.after)}</div>
+        <div class="ege-input-wrap">
+          <input type="text" class="ege-input" data-gram-id="${it.id}" value="${esc(S.ans[it.id] || "")}"
+            placeholder="Type your answer..." autocomplete="off" autocorrect="off" autocapitalize="off"
+            spellcheck="false" data-gramm="false" data-enable-grammarly="false" data-lt-active="false">
+        </div>
+      </div>
+    `).join("");
+    return `<h3 style="margin:18px 0 10px;font-size:18px;color:var(--accent-dark)">${esc(grp.groupTitle)}</h3>${rows}`;
+  }).join("");
+
+  return `
+    <div class="card">
+      <div class="sec-badge">Раздел 3. Грамматика и лексика</div>
+      <h2 class="ex-title">Задания 19–24</h2>
+      <div class="ru-rubric">
+        Прочитайте приведённые ниже тексты. Преобразуйте, если необходимо, слова, напечатанные заглавными буквами, так, чтобы они грамматически соответствовали содержанию текстов. Заполните пропуски полученными словами. Каждый пропуск соответствует отдельному заданию из группы <strong>19–24</strong>.
+      </div>
+      <div class="warn-strip">
+        <strong>Важно:</strong> Регистр букв и пробелы не влияют на результат (текст автоматически отображается заглавными, как в бланке ЕГЭ). <strong>Краткие формы с апострофом не засчитываются</strong> — пишите глаголы полностью.
+      </div>
+      ${blocks}
+    </div>
+  `;
+}
+
+/* ---------------- SCREEN 7: WORD FORMATION TASKS 25–29 ---------------- */
+function screen7_WordForm25_29(){
+  const rows = TASK25_29.items.map(it => `
+    <div class="gram-block">
+      <div class="gram-header">
+        <span class="gram-num">Задание ${it.id}</span>
+        <span class="base-word">${esc(it.base)}</span>
+      </div>
+      <div class="gram-text">${esc(it.before)}<span class="gap-badge">${it.id}</span>${esc(it.after)}</div>
+      <div class="ege-input-wrap">
+        <input type="text" class="ege-input" data-gram-id="${it.id}" value="${esc(S.ans[it.id] || "")}"
+          placeholder="Type your answer..." autocomplete="off" autocorrect="off" autocapitalize="off"
+          spellcheck="false" data-gramm="false" data-enable-grammarly="false" data-lt-active="false">
+      </div>
+    </div>
+  `).join("");
+
+  return `
+    <div class="card">
+      <div class="sec-badge">Раздел 3. Грамматика и лексика</div>
+      <h2 class="ex-title">Задания 25–29</h2>
+      <div class="ru-rubric">
+        Прочитайте приведённый ниже текст. Образуйте от слов, напечатанных заглавными буквами, однокоренные слова так, чтобы они грамматически и лексически соответствовали содержанию текста. Заполните пропуски полученными словами. Каждый пропуск соответствует отдельному заданию из группы <strong>25–29</strong>.
+      </div>
+      <div class="warn-strip">
+        <strong>Важно:</strong> Регистр букв и пробелы не влияют на результат (текст автоматически отображается заглавными, как в бланке ЕГЭ). <strong>Краткие формы с апострофом не засчитываются.</strong>
+      </div>
+      <h3 style="margin:14px 0 10px;font-size:18px;color:var(--accent-dark)">${esc(TASK25_29.groupTitle)}</h3>
+      ${rows}
+    </div>
+  `;
+}
+
+/* ---------------- SCREEN 8: LEXICAL MCQ TASKS 30–36 ---------------- */
+function screen8_Lexical30_36(){
+  const lexBadge = (id) => {
+    const v = S.ans[id];
+    const item = TASK30_36.find(x => x.id === id);
+    const word = v && item ? item.opts[parseInt(v,10) - 1] : "";
+    return `<span class="gap-badge${v ? " filled" : ""}">[${id}${word ? ": " + esc(word) : ""}]</span>`;
+  };
+
+  const qs = TASK30_36.map(item => {
+    const cur = S.ans[item.id] || "";
+    const opts = item.opts.map((w, idx) => {
+      const val = String(idx + 1);
+      return `
+        <button type="button" class="mcq-opt${cur === val ? " active" : ""}" data-id="${item.id}" data-val="${val}">
+          <span class="mcq-opt-idx">${val})</span>
+          <span>${esc(w)}</span>
+        </button>
+      `;
+    }).join("");
+    return `
+      <div class="mcq-card">
+        <div class="mcq-q"><span class="mcq-num">Задание ${item.id}</span></div>
+        <div>${opts}</div>
+      </div>
+    `;
+  }).join("");
+
+  return `
+    <div class="card">
+      <div class="sec-badge">Раздел 3. Грамматика и лексика</div>
+      <h2 class="ex-title">Задания 30–36</h2>
+      <div class="ru-rubric">
+        Прочитайте текст с пропусками, обозначенными номерами <strong>30–36</strong>. Эти номера соответствуют заданиям 30–36, в которых представлены возможные варианты ответов. Выберите цифру <strong>1, 2, 3 или 4</strong>, соответствующую выбранному Вами варианту ответа.
+      </div>
+      <div class="split-grid">
+        <div class="text-card passage sticky-pane">
+          <h3>Backstage at Meadowbrook</h3>
+          <p>When my older cousin offered to get me a volunteer pass for the Meadowbrook Indie Festival, I signed up immediately without even checking the weather forecast. On my first morning, I had to ${lexBadge("30")} to a completely different pace of life — waking up at 5:30 a.m. in a damp tent while sound engineers were already testing the speakers.</p>
+          <p>At first, I assumed backstage work meant chatting with famous bands, yet it quickly ${lexBadge("31")} out to be mostly hauling crates of bottled water and guiding lost delivery vans through narrow gates. Still, on Saturday afternoon I finally caught a brief ${lexBadge("32")} of my favourite indie drummer walking past the catering tent with a mug of tea, which kept me smiling for hours.</p>
+          <p>Just twenty minutes before the evening show, a sudden thunderstorm knocked out the main generator, plunging the outdoor stage into darkness. While everyone else panicked, our team leader Tessa stayed calm and quickly ${lexBadge("33")} up with a backup plan: moving the headline act into a smaller dry marquee for an acoustic set. Carrying battery-powered speakers, microphone stands, and folding chairs across a muddy field at such short ${lexBadge("34")} seemed impossible, yet ten soaked volunteers pulled it off with two minutes to spare.</p>
+          <p>Once the band launched into their opening song, Tessa handed round mugs of hot tea to the whole crew. ${lexBadge("35")} our mud-splattered boots and the cramped space, that unplanned acoustic set became the most memorable gig of the festival. Looking back, I wouldn't trade that chaotic weekend for a VIP ticket — and it definitely taught me never to take hot tea or a reliable team for ${lexBadge("36")}.</p>
+        </div>
+        <div>${qs}</div>
+      </div>
+    </div>
+  `;
+}
+
+/* ---------------- SCREEN 9: WRITING TASK 37 (EMAIL) ---------------- */
+function screen9_Writing37(){
+  const w = countEgeWords(S.writing37);
+  const cls = w === 0 ? "" : (w >= 90 && w <= 154 ? " ok" : (w < 90 ? " warn" : " bad"));
+  return `
+    <div class="card">
+      <div class="sec-badge">Раздел 4. Письменная речь</div>
+      <h2 class="ex-title">Задание 37 (Email)</h2>
+      <div class="email-box">
+        <div class="email-meta">
+          <strong>From:</strong> Claire@mail.uk<br>
+          <strong>To:</strong> Russian_friend@ege.ru<br>
+          <strong>Subject:</strong> Music and concerts
+        </div>
+        <p style="margin:0 0 10px"><em>...I've just got back from a local open-air music festival, and the atmosphere was incredible! Do you prefer listening to music live or on headphones at home? What kind of music is most popular among teenagers in Russia right now? Do you think learning to play a musical instrument is useful, and why?</em></p>
+        <p style="margin:0 0 12px"><em>Next month, my older brother is opening a small board-game café in our town...</em></p>
+        <p style="margin:0 0 6px"><strong>Write an email to Claire.</strong> In your message:</p>
+        <ul style="margin:0 0 8px;padding-left:20px">
+          <li>answer her questions;</li>
+          <li>ask 3 questions about her brother's board-game café.</li>
+        </ul>
+        <p style="margin:0"><strong>Write 100–140 words.</strong> Remember the rules of email writing.</p>
+      </div>
+
+      <textarea id="ta-37" class="writing-ta" placeholder="Write your email here..."
+        spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"
+        data-gramm="false" data-enable-grammarly="false" data-lt-active="false">${esc(S.writing37)}</textarea>
+
+      <div class="wc-bar">
+        <span>Target: <strong>100–140 words</strong> (acceptable range: 90–154)</span>
+        <span class="wc-badge${cls}" id="wc-37">Words: ${w}</span>
+      </div>
+    </div>
+  `;
+}
+
+/* ---------------- SCREEN 10: WRITING TASK 38 (38.1 / 38.2) ---------------- */
+function renderPieChartSVG(){
+  // Exact values: 35%, 25%, 20%, 12%, 8% (total = 100%)
+  // Starting at 12 o'clock (-90 deg) clockwise:
+  // 35%: 0 -> 126 deg; 25%: 126 -> 216 deg; 20%: 216 -> 288 deg; 12%: 288 -> 331.2 deg; 8%: 331.2 -> 360 deg
+  const data = [
+    { pct:35, label:"Travelling with friends", color:"#43892f" },
+    { pct:25, label:"Working a part-time job", color:"#86b86b" },
+    { pct:20, label:"Attending a summer camp", color:"#3b82f6" },
+    { pct:12, label:"Relaxing at home", color:"#f59e0b" },
+    { pct:8,  label:"Volunteering for a local project", color:"#334155" }
+  ];
+  const cx = 115, cy = 115, r = 82;
+  let acc = 0;
+  let slices = "";
+  let labels = "";
+  data.forEach(d => {
+    const a1 = (acc / 100) * 2 * Math.PI - Math.PI / 2;
+    acc += d.pct;
+    const a2 = (acc / 100) * 2 * Math.PI - Math.PI / 2;
+    const x1 = cx + r * Math.cos(a1), y1 = cy + r * Math.sin(a1);
+    const x2 = cx + r * Math.cos(a2), y2 = cy + r * Math.sin(a2);
+    const large = d.pct > 50 ? 1 : 0;
+    slices += `<path d="M ${cx} ${cy} L ${x1.toFixed(1)} ${y1.toFixed(1)} A ${r} ${r} 0 ${large} 1 ${x2.toFixed(1)} ${y2.toFixed(1)} Z" fill="${d.color}" stroke="#ffffff" stroke-width="2"/>`;
+    const mid = (a1 + a2) / 2;
+    const lx = cx + (r + 20) * Math.cos(mid);
+    const ly = cy + (r + 20) * Math.sin(mid) + 4;
+    labels += `<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2f2a21">${d.pct}%</text>`;
+  });
+
+  const leg = data.map(d =>
+    `<div class="leg-item"><span class="leg-swatch" style="background:${d.color};border-color:${d.color}"></span><span>${esc(d.label)} (<strong>${d.pct}%</strong>)</span></div>`
+  ).join("");
+
+  return `
+    <div class="chart-wrap">
+      <svg viewBox="0 0 230 230" width="215" height="215" role="img" aria-label="Survey pie chart: 35%, 25%, 20%, 12%, 8%">
+        ${slices}${labels}
+      </svg>
+      <div class="chart-legend">${leg}</div>
+    </div>
+  `;
+}
+
+function screen10_Writing38(){
+  const opt = S.writing38Option;
+  const w = countEgeWords(S.writing38);
+  const cls = w === 0 ? "" : (w >= 180 && w <= 275 ? " ok" : (w < 180 ? " warn" : " bad"));
+
+  let promptHTML = `<div class="info-strip" style="margin-top:0">Please choose either <strong>38.1</strong> or <strong>38.2</strong> above to view the survey data and plan.</div>`;
+
+  if (opt === "38.1") {
+    promptHTML = `
+      <div class="email-box" style="margin-bottom:0">
+        <p style="margin:0 0 8px"><strong>38.1</strong> Imagine that you are doing a project on <strong>what practical skills teenagers in Zetland want to learn outside school</strong>. You have found some data on the subject — the results of a survey conducted among Zetland teenagers (see the table below). Comment on the survey data and give your opinion on the subject of the project.</p>
+        <p style="margin:0 0 6px;font-size:14px;color:var(--muted)"><em>The survey question: What practical skill would you most like to learn outside school? (Choose one option)</em></p>
+        <table class="survey-table">
+          <thead><tr><th>Options</th><th>Number of respondents (%)</th></tr></thead>
+          <tbody>
+            <tr><td>Managing personal finances</td><td>34%</td></tr>
+            <tr><td>Public speaking and debating</td><td>26%</td></tr>
+            <tr><td>Cooking healthy meals</td><td>19%</td></tr>
+            <tr><td>Basic coding and web design</td><td>13%</td></tr>
+            <tr><td>Driving a car</td><td>8%</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:10px 0 6px"><strong>Write 200–250 words.</strong> Use the following plan:</p>
+        <ul style="margin:0;padding-left:20px;font-size:14.5px">
+          <li>make an opening statement on the subject of the project;</li>
+          <li>select and report 2–3 facts;</li>
+          <li>make 1–2 comparisons where relevant and give your comments;</li>
+          <li>outline a problem that can arise with learning new skills independently and suggest a way of solving it;</li>
+          <li>conclude by giving and explaining your opinion on the importance of practical life skills for teenagers.</li>
+        </ul>
+      </div>
+    `;
+  } else if (opt === "38.2") {
+    promptHTML = `
+      <div class="email-box" style="margin-bottom:0">
+        <p style="margin:0 0 8px"><strong>38.2</strong> Imagine that you are doing a project on <strong>how teenagers in Zetland prefer to spend their summer holidays</strong>. You have found some data on the subject — the results of a survey conducted among Zetland teenagers (see the pie chart below). Comment on the survey data and give your opinion on the subject of the project.</p>
+        <p style="margin:0 0 6px;font-size:14px;color:var(--muted)"><em>The survey question: How do you prefer to spend your summer holidays? (Choose one option)</em></p>
+        ${renderPieChartSVG()}
+        <p style="margin:10px 0 6px"><strong>Write 200–250 words.</strong> Use the following plan:</p>
+        <ul style="margin:0;padding-left:20px;font-size:14.5px">
+          <li>make an opening statement on the subject of the project;</li>
+          <li>select and report 2–3 facts;</li>
+          <li>make 1–2 comparisons where relevant and give your comments;</li>
+          <li>outline a problem that can arise with working a part-time job during summer holidays and suggest a way of solving it;</li>
+          <li>conclude by giving and explaining your opinion on the importance of having a well-planned summer break for teenagers.</li>
+        </ul>
+      </div>
+    `;
+  }
+
+  return `
+    <div class="card">
+      <div class="sec-badge">Раздел 4. Письменная речь</div>
+      <h2 class="ex-title">Задание 38 (Project Essay)</h2>
+      <div class="ru-rubric">
+        Выберите только <strong>ОДНО</strong> из двух предложенных заданий (<strong>38.1</strong> или <strong>38.2</strong>) и выполните его согласно данному плану.
+      </div>
+
+      <div class="opt-switch">
+        <button type="button" class="opt-card-btn${opt === "38.1" ? " active" : ""}" data-opt38="38.1">
+          <div class="oc-num">Option 38.1 (Table)</div>
+          <div class="oc-desc">Practical skills teenagers in Zetland want to learn outside school</div>
+        </button>
+        <button type="button" class="opt-card-btn${opt === "38.2" ? " active" : ""}" data-opt38="38.2">
+          <div class="oc-num">Option 38.2 (Pie Chart)</div>
+          <div class="oc-desc">How teenagers in Zetland prefer to spend their summer holidays</div>
+        </button>
+      </div>
+
+      <div class="split-grid">
+        <div class="sticky-pane">${promptHTML}</div>
+        <div>
+          <textarea id="ta-38" class="writing-ta" style="min-height:380px"
+            placeholder="${opt ? "Write your essay for Option " + opt + " here..." : "Select Option 38.1 or 38.2 above, then write your essay here..."}"
+            spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"
+            data-gramm="false" data-enable-grammarly="false" data-lt-active="false">${esc(S.writing38)}</textarea>
+          <div class="wc-bar">
+            <span>Target: <strong>200–250 words</strong> (acceptable range: 180–275)</span>
+            <span class="wc-badge${cls}" id="wc-38">Words: ${w}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+/* Bind screen interactive handlers */
+function bindScreenEvents(){
+  if (S.screen === 0) bindPlayerEvents(1);
+  if (S.screen === 1) bindPlayerEvents(2);
+  if (S.screen === 2) bindPlayerEvents(3);
+
+  // Pill buttons & MCQ options
+  app.querySelectorAll("[data-id][data-val]").forEach(btn => {
+    btn.onclick = () => {
+      const id = btn.getAttribute("data-id");
+      const val = btn.getAttribute("data-val");
+      S.ans[id] = val;
+      saveState();
+      // For screens with live tables/badges/duplicates, re-render smoothly preserving scroll
+      if ([0, 1, 3, 4, 8].includes(S.screen)) {
+        const y = window.scrollY;
+        renderScreen();
+        window.scrollTo(0, y);
+      } else {
+        app.querySelectorAll(`[data-id="${id}"]`).forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+      }
+    };
+  });
+
+  // Grammar / Word Formation text inputs
+  app.querySelectorAll("[data-gram-id]").forEach(inp => {
+    const id = inp.getAttribute("data-gram-id");
+    inputLastLen["g_" + id] = inp.value.length;
+    inp.addEventListener("input", () => {
+      trackBurstTyping("g_" + id, inp.value);
+      S.ans[id] = inp.value;
+      saveState();
+    });
+  });
+
+  // Writing 37
+  const ta37 = document.getElementById("ta-37");
+  if (ta37) {
+    inputLastLen["w37"] = ta37.value.length;
+    ta37.addEventListener("input", () => {
+      trackBurstTyping("w37", ta37.value);
+      S.writing37 = ta37.value;
+      saveState();
+      const w = countEgeWords(S.writing37);
+      const badge = document.getElementById("wc-37");
+      if (badge) {
+        badge.textContent = "Words: " + w;
+        badge.className = "wc-badge" + (w === 0 ? "" : (w >= 90 && w <= 154 ? " ok" : (w < 90 ? " warn" : " bad")));
+      }
+    });
+  }
+
+  // Writing 38
+  app.querySelectorAll("[data-opt38]").forEach(btn => {
+    btn.onclick = () => {
+      const nextOpt = btn.getAttribute("data-opt38");
+      if (S.writing38Option === nextOpt) return;
+      const hasText = (S.writing38 || "").trim().length > 15;
+      if (S.writing38Option && hasText) {
+        openConfirm(
+          "Switch Task 38 option?",
+          `You have already started writing for Option ${S.writing38Option}. Switching to Option ${nextOpt} will change your selected topic label (your draft text will remain in the box). Are you sure you want to switch?`,
+          `Switch to ${nextOpt}`,
+          () => {
+            S.writing38Option = nextOpt;
+            saveState();
+            renderScreen();
+          }
+        );
+      } else {
+        S.writing38Option = nextOpt;
+        saveState();
+        renderScreen();
+      }
+    };
+  });
+
+  const ta38 = document.getElementById("ta-38");
+  if (ta38) {
+    inputLastLen["w38"] = ta38.value.length;
+    ta38.addEventListener("input", () => {
+      trackBurstTyping("w38", ta38.value);
+      S.writing38 = ta38.value;
+      saveState();
+      const w = countEgeWords(S.writing38);
+      const badge = document.getElementById("wc-38");
+      if (badge) {
+        badge.textContent = "Words: " + w;
+        badge.className = "wc-badge" + (w === 0 ? "" : (w >= 180 && w <= 275 ? " ok" : (w < 180 ? " warn" : " bad")));
+      }
+    });
+  }
+}
+
+/* ---------------- SUBMITTING / DONE / RECOVERY SCREENS ---------------- */
+function renderSubmitting(isAuto){
+  app.className = "narrow";
+  app.innerHTML = `
+    <div class="card center-card">
+      <div class="spinner"></div>
+      <h2 style="margin:0 0 8px">${isAuto ? "Exam time has expired" : "Submitting your exam"}</h2>
+      <p style="margin:0;color:var(--muted)">Syncing answers with server, please wait... Do not close this tab.</p>
+    </div>
+  `;
+}
+
+function renderDone(info){
+  document.body.classList.remove("testing","blurred");
+  app.className = "narrow";
+  const who = info ? info.name : (S.firstName + " " + S.surname).trim();
+  const grp = info ? info.group : S.group;
+  app.innerHTML = `
+    <div class="card center-card">
+      <div class="check-icon">✓</div>
+      <h2 style="margin:0 0 10px">Answers submitted</h2>
+      <p style="margin:0 0 12px;color:var(--ink);font-size:16px">
+        Thank you, <strong>${esc(who)}</strong> (${esc(grp)}).
+      </p>
+      <p style="margin:0;color:var(--muted);font-size:15px">
+        Your answers have been sent to your teacher for assessment. You may now close this page.
+      </p>
+    </div>
+  `;
+}
+
+function renderRecovery(){
+  document.body.classList.remove("testing","blurred");
+  app.className = "narrow";
+  const p = lastSubmissionPayload || buildPayload();
+  const backupText = buildBackupText(p);
+
+  app.innerHTML = `
+    <div class="card center-card">
+      <h2 style="margin:0 0 10px;color:var(--danger)">Connection problem</h2>
+      <p style="margin:0 0 14px;color:var(--ink)">
+        Your answers are safely saved on this device, but could not be sent right now. Please try again, or save a backup copy and send it to your teacher.
+      </p>
+      <div class="recovery-actions">
+        <button type="button" class="btn btn-primary" id="btn-retry-sub">Try again</button>
+        <button type="button" class="btn btn-secondary" id="btn-copy-bak">Copy my answers</button>
+        <button type="button" class="btn btn-secondary" id="btn-dl-bak">Download Backup Answers (.txt)</button>
+      </div>
+      <p id="bak-msg" style="margin:14px 0 0;font-size:14px;color:var(--accent-dark);min-height:20px"></p>
+    </div>
+  `;
+
+  document.getElementById("btn-retry-sub").onclick = async () => {
+    renderSubmitting(false);
+    const ok = await deliverPayload(p, false);
+    if (ok) {
+      S.phase = "done";
+      try {
+        localStorage.setItem(CONFIG.STORE_DONE, JSON.stringify({
+          name: S.firstName + " " + S.surname,
+          group: S.group,
+          submittedAt: S.submittedAt || Date.now()
+        }));
+        localStorage.removeItem(CONFIG.STORE_PROG);
+      } catch(e){}
+      renderDone();
+    } else {
+      renderRecovery();
+      const m = document.getElementById("bak-msg");
+      if (m) m.textContent = "Still offline. Please download or copy your backup and send it to your teacher.";
+    }
+  };
+
+  document.getElementById("btn-copy-bak").onclick = () => {
+    const setMsg = (t) => { const m = document.getElementById("bak-msg"); if (m) m.textContent = t; };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(backupText).then(
+        () => setMsg("Copied! Paste and send this text to your teacher."),
+        () => fallbackCopy(backupText, setMsg)
+      );
+    } else {
+      fallbackCopy(backupText, setMsg);
+    }
+  };
+
+  document.getElementById("btn-dl-bak").onclick = () => {
+    const blob = new Blob([backupText], { type:"text/plain;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    const safeName = (S.surname + "_" + S.firstName).replace(/[^A-Za-zА-Яа-яЁё0-9_-]/g,"") || "student";
+    a.href = url;
+    a.download = `EGE_English_Backup_${safeName}.txt`;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 1000);
+    const m = document.getElementById("bak-msg");
+    if (m) m.textContent = "Backup file downloaded. Send this .txt file to your teacher.";
+  };
+}
+
+function fallbackCopy(txt, cb){
+  const ta = document.createElement("textarea");
+  ta.value = txt;
+  ta.style.position = "fixed";
+  ta.style.left = "-9999px";
+  document.body.appendChild(ta);
+  ta.select();
+  try {
+    document.execCommand("copy");
+    cb("Copied! Paste and send this text to your teacher.");
+  } catch(e) {
+    cb("Could not copy automatically — please use Download Backup Answers (.txt).");
+  }
+  ta.remove();
+}
+
+/* ============================================================================
+   BOOT / INIT
+   ============================================================================ */
+function boot(){
+  // Teacher reset via ?teacher=reset
+  try {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("teacher") === "reset") {
+      localStorage.removeItem(CONFIG.STORE_PROG);
+      localStorage.removeItem(CONFIG.STORE_DONE);
+      window.history.replaceState({}, document.title, window.location.pathname);
+    }
+  } catch(e){}
+
+  setupAudioListeners();
+  setupAntiCheat();
+
+  // Check if already completed
+  try {
+    const doneRaw = localStorage.getItem(CONFIG.STORE_DONE);
+    if (doneRaw) {
+      renderDone(JSON.parse(doneRaw));
+      return;
+    }
+  } catch(e){}
+
+  // Restore saved progress
+  try {
+    const progRaw = localStorage.getItem(CONFIG.STORE_PROG);
+    if (progRaw) {
+      const saved = JSON.parse(progRaw);
+      if (saved && saved.phase === "test" && saved.startedAt) {
+        S = Object.assign(defaultState(), saved);
+        S.ac = Object.assign(defaultState().ac, saved.ac || {});
+        S.ac.reloads = (S.ac.reloads || 0) + 1;
+        S.screenEnteredAt = Date.now();
+        saveState();
+        document.body.classList.add("testing");
+        applyWatermark();
+        startTimer();
+        renderScreen();
+        return;
+      } else if (saved && saved.phase === "recovery") {
+        S = Object.assign(defaultState(), saved);
+        renderRecovery();
+        return;
+      }
+    }
+  } catch(e){}
+
+  renderStart();
+}
+
+boot();
+})();
+</script>
+</body>
+</html>
