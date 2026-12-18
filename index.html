@@ -259,6 +259,18 @@ body.testing #topbar{display:block}
   margin-bottom:8px;
 }
 .ex-title{margin:0 0 10px;font-size:22px;font-weight:800;color:var(--ink)}
+.ex-head-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.ex-head-row .ex-title{margin:0}
+.pts-pill{
+  font-size:13px;
+  font-weight:700;
+  color:var(--accent-dark);
+  background:var(--accent-soft);
+  border:1px solid var(--border-strong);
+  padding:4px 11px;
+  border-radius:999px;
+  white-space:nowrap;
+}
 .ru-rubric{
   background:#f8fbf3;
   border:1px solid var(--border);
@@ -752,7 +764,7 @@ body.testing #topbar{display:block}
 const CONFIG = {
   TEST_TITLE: "Russian Unified State Exam in English",
   DURATION_MIN: 190,
-  ASSET_VERSION: "1.0",
+  ASSET_VERSION: "2.0",
   AUDIO: {
     1: "./audio1.mp3",
     2: "./audio2.mp3",
@@ -770,9 +782,9 @@ const CONFIG = {
     writing38Option: "entry.111568099",   // 8. writing_38_option ("38.1" / "38.2")
     writing38:       "entry.1357893529"   // 9. writing_38 (Raw Essay)
   },
-  STORE_PROG: "ruse_eng_11_v23_prog",
-  STORE_DONE: "ruse_eng_11_v23_done",
-  STORE_ATT:  "ruse_eng_11_v23_att"
+  STORE_PROG: "ruse_eng_11_v24_prog",
+  STORE_DONE: "ruse_eng_11_v24_done",
+  STORE_ATT:  "ruse_eng_11_v24_att"
 };
 
 /* ============================================================================
@@ -1727,7 +1739,7 @@ function renderStart(){
   app.className = "narrow";
   app.innerHTML = `
     <h1 class="page-title">${esc(CONFIG.TEST_TITLE)}</h1>
-    <p class="page-sub">11 exercises · ${CONFIG.DURATION_MIN} minutes</p>
+    <p class="page-sub">11 exercises · ${CONFIG.DURATION_MIN} minutes · 42 automated raw points (+ 20 Writing points graded separately)</p>
 
     <div class="card">
       <ul class="rules-list">
@@ -1735,6 +1747,7 @@ function renderStart(){
         <li>Each Listening track plays <strong>once</strong> (both playbacks and all official exam pauses are already included inside the recording — no pause, rewind, or replay). Do not reload the page while audio is playing.</li>
         <li>Once you move on to the next exercise, you <strong>cannot go back</strong>.</li>
         <li><strong>Spelling is marked strictly</strong> — letter case and spaces do not affect your score, but <strong>contracted forms (with an apostrophe) are not accepted</strong> in Tasks 19–29. Write all verb forms in full.</li>
+        <li><strong>Official raw-point scoring:</strong> Listening — <strong>12 pts</strong> (Task 1: max 3, Task 2: max 2, Tasks 3–9: 1 pt each); Reading — <strong>12 pts</strong> (Task 10: max 3, Task 11: max 2, Tasks 12–18: 1 pt each); Grammar &amp; Vocabulary — <strong>18 pts</strong> (Tasks 19–36: 1 pt each). Total automated part: <strong>42 raw points</strong>. The Writing section (<strong>20 pts</strong>: Task 37 — 6 pts, Task 38 — 14 pts) is graded separately by your teacher.</li>
         <li>Your answers are saved automatically. You have <strong>one attempt</strong>.</li>
       </ul>
     </div>
@@ -1964,7 +1977,7 @@ function screen0_Listening1(){
   return `
     <div class="card">
       <div class="sec-badge">Раздел 1. Аудирование</div>
-      <h2 class="ex-title">Задание 1</h2>
+      <div class="ex-head-row"><h2 class="ex-title">Задание 1</h2><span class="pts-pill">Max: 3 raw pts (−1 per mistake)</span></div>
       <div class="ru-rubric">
         Вы услышите 6 высказываний. Установите соответствие между высказываниями каждого говорящего <strong>A–F</strong> и утверждениями, данными в списке <strong>1–7</strong>. Используйте каждое утверждение, обозначенное соответствующей цифрой, <strong>только один раз</strong>. В задании есть <strong>одно лишнее утверждение</strong>. Вы услышите запись дважды.
       </div>
@@ -2001,7 +2014,7 @@ function screen1_Listening2(){
   return `
     <div class="card">
       <div class="sec-badge">Раздел 1. Аудирование</div>
-      <h2 class="ex-title">Задание 2</h2>
+      <div class="ex-head-row"><h2 class="ex-title">Задание 2</h2><span class="pts-pill">Max: 2 raw pts (−1 per mistake)</span></div>
       <div class="ru-rubric">
         Вы услышите диалог. Определите, какие из приведённых утверждений <strong>A–G</strong> соответствуют содержанию текста (<strong>1 — True</strong>), какие не соответствуют (<strong>2 — False</strong>) и о чём в тексте не сказано, то есть на основании текста нельзя дать ни положительного, ни отрицательного ответа (<strong>3 — Not stated</strong>). Вы услышите запись дважды.
       </div>
@@ -2039,7 +2052,7 @@ function screen2_Listening3_9(){
   return `
     <div class="card">
       <div class="sec-badge">Раздел 1. Аудирование</div>
-      <h2 class="ex-title">Задания 3–9</h2>
+      <div class="ex-head-row"><h2 class="ex-title">Задания 3–9</h2><span class="pts-pill">Max: 7 raw pts (1 pt each)</span></div>
       <div class="ru-rubric">
         Вы услышите интервью. В заданиях <strong>3–9</strong> выберите цифру <strong>1, 2 или 3</strong>, соответствующую выбранному Вами варианту ответа. Вы услышите запись дважды.
       </div>
@@ -2087,7 +2100,7 @@ function screen3_Reading10(){
   return `
     <div class="card">
       <div class="sec-badge">Раздел 2. Чтение</div>
-      <h2 class="ex-title">Задание 10</h2>
+      <div class="ex-head-row"><h2 class="ex-title">Задание 10</h2><span class="pts-pill">Max: 3 raw pts (−1 per mistake)</span></div>
       <div class="ru-rubric">
         Установите соответствие между текстами <strong>A–G</strong> и заголовками <strong>1–8</strong>. Используйте каждую цифру <strong>только один раз</strong>. В задании <strong>один заголовок лишний</strong>.
       </div>
@@ -2138,7 +2151,7 @@ function screen4_Reading11(){
   return `
     <div class="card">
       <div class="sec-badge">Раздел 2. Чтение</div>
-      <h2 class="ex-title">Задание 11</h2>
+      <div class="ex-head-row"><h2 class="ex-title">Задание 11</h2><span class="pts-pill">Max: 2 raw pts (−1 per mistake)</span></div>
       <div class="ru-rubric">
         Прочитайте текст и заполните пропуски <strong>A–F</strong> частями предложений, обозначенными цифрами <strong>1–7</strong>. <strong>Одна из частей в списке 1–7 лишняя.</strong>
       </div>
@@ -2187,7 +2200,7 @@ function screen5_Reading12_18(){
   return `
     <div class="card">
       <div class="sec-badge">Раздел 2. Чтение</div>
-      <h2 class="ex-title">Задания 12–18</h2>
+      <div class="ex-head-row"><h2 class="ex-title">Задания 12–18</h2><span class="pts-pill">Max: 7 raw pts (1 pt each)</span></div>
       <div class="ru-rubric">
         Прочитайте текст и выполните задания <strong>12–18</strong>. В каждом задании выберите цифру <strong>1, 2, 3 или 4</strong>, соответствующую выбранному Вами варианту ответа.
       </div>
@@ -2225,7 +2238,7 @@ function screen6_Grammar19_24(){
   return `
     <div class="card">
       <div class="sec-badge">Раздел 3. Грамматика и лексика</div>
-      <h2 class="ex-title">Задания 19–24</h2>
+      <div class="ex-head-row"><h2 class="ex-title">Задания 19–24</h2><span class="pts-pill">Max: 6 raw pts (1 pt each)</span></div>
       <div class="ru-rubric">
         Прочитайте приведённые ниже тексты. Преобразуйте, если необходимо, слова, напечатанные заглавными буквами, так, чтобы они грамматически соответствовали содержанию текстов. Заполните пропуски полученными словами. Каждый пропуск соответствует отдельному заданию из группы <strong>19–24</strong>.
       </div>
@@ -2257,7 +2270,7 @@ function screen7_WordForm25_29(){
   return `
     <div class="card">
       <div class="sec-badge">Раздел 3. Грамматика и лексика</div>
-      <h2 class="ex-title">Задания 25–29</h2>
+      <div class="ex-head-row"><h2 class="ex-title">Задания 25–29</h2><span class="pts-pill">Max: 5 raw pts (1 pt each)</span></div>
       <div class="ru-rubric">
         Прочитайте приведённый ниже текст. Образуйте от слов, напечатанных заглавными буквами, однокоренные слова так, чтобы они грамматически и лексически соответствовали содержанию текста. Заполните пропуски полученными словами. Каждый пропуск соответствует отдельному заданию из группы <strong>25–29</strong>.
       </div>
@@ -2301,7 +2314,7 @@ function screen8_Lexical30_36(){
   return `
     <div class="card">
       <div class="sec-badge">Раздел 3. Грамматика и лексика</div>
-      <h2 class="ex-title">Задания 30–36</h2>
+      <div class="ex-head-row"><h2 class="ex-title">Задания 30–36</h2><span class="pts-pill">Max: 7 raw pts (1 pt each)</span></div>
       <div class="ru-rubric">
         Прочитайте текст с пропусками, обозначенными номерами <strong>30–36</strong>. Эти номера соответствуют заданиям 30–36, в которых представлены возможные варианты ответов. Выберите цифру <strong>1, 2, 3 или 4</strong>, соответствующую выбранному Вами варианту ответа.
       </div>
@@ -2326,7 +2339,7 @@ function screen9_Writing37(){
   return `
     <div class="card">
       <div class="sec-badge">Раздел 4. Письменная речь</div>
-      <h2 class="ex-title">Задание 37 (Email)</h2>
+      <div class="ex-head-row"><h2 class="ex-title">Задание 37 (Email)</h2><span class="pts-pill">Max: 6 pts · Teacher-graded separately</span></div>
       <div class="email-box">
         <div class="email-meta">
           <strong>From:</strong> Claire@mail.uk<br>
@@ -2452,7 +2465,7 @@ function screen10_Writing38(){
   return `
     <div class="card">
       <div class="sec-badge">Раздел 4. Письменная речь</div>
-      <h2 class="ex-title">Задание 38 (Project Essay)</h2>
+      <div class="ex-head-row"><h2 class="ex-title">Задание 38 (Project Essay)</h2><span class="pts-pill">Max: 14 pts · Teacher-graded separately</span></div>
       <div class="ru-rubric">
         Выберите только <strong>ОДНО</strong> из двух предложенных заданий (<strong>38.1</strong> или <strong>38.2</strong>) и выполните его согласно данному плану.
       </div>
@@ -2706,6 +2719,8 @@ function boot(){
     if (params.get("teacher") === "reset") {
       localStorage.removeItem(CONFIG.STORE_PROG);
       localStorage.removeItem(CONFIG.STORE_DONE);
+      localStorage.removeItem("ruse_eng_11_v23_prog");
+      localStorage.removeItem("ruse_eng_11_v23_done");
       window.history.replaceState({}, document.title, window.location.pathname);
     }
   } catch(e){}
