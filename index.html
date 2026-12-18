@@ -764,7 +764,7 @@ body.testing #topbar{display:block}
 const CONFIG = {
   TEST_TITLE: "Russian Unified State Exam in English",
   DURATION_MIN: 190,
-  ASSET_VERSION: "2.0",
+  ASSET_VERSION: "3.0",
   AUDIO: {
     1: "./audio1.mp3",
     2: "./audio2.mp3",
@@ -782,9 +782,9 @@ const CONFIG = {
     writing38Option: "entry.111568099",   // 8. writing_38_option ("38.1" / "38.2")
     writing38:       "entry.1357893529"   // 9. writing_38 (Raw Essay)
   },
-  STORE_PROG: "ruse_eng_11_v24_prog",
-  STORE_DONE: "ruse_eng_11_v24_done",
-  STORE_ATT:  "ruse_eng_11_v24_att"
+  STORE_PROG: "ruse_eng_11_v25_prog",
+  STORE_DONE: "ruse_eng_11_v25_done",
+  STORE_ATT:  "ruse_eng_11_v25_att"
 };
 
 /* ============================================================================
@@ -1739,7 +1739,7 @@ function renderStart(){
   app.className = "narrow";
   app.innerHTML = `
     <h1 class="page-title">${esc(CONFIG.TEST_TITLE)}</h1>
-    <p class="page-sub">11 exercises · ${CONFIG.DURATION_MIN} minutes · 42 automated raw points (+ 20 Writing points graded separately)</p>
+    <p class="page-sub">11 exercises · ${CONFIG.DURATION_MIN} minutes</p>
 
     <div class="card">
       <ul class="rules-list">
@@ -1747,7 +1747,7 @@ function renderStart(){
         <li>Each Listening track plays <strong>once</strong> (both playbacks and all official exam pauses are already included inside the recording — no pause, rewind, or replay). Do not reload the page while audio is playing.</li>
         <li>Once you move on to the next exercise, you <strong>cannot go back</strong>.</li>
         <li><strong>Spelling is marked strictly</strong> — letter case and spaces do not affect your score, but <strong>contracted forms (with an apostrophe) are not accepted</strong> in Tasks 19–29. Write all verb forms in full.</li>
-        <li><strong>Official raw-point scoring:</strong> Listening — <strong>12 pts</strong> (Task 1: max 3, Task 2: max 2, Tasks 3–9: 1 pt each); Reading — <strong>12 pts</strong> (Task 10: max 3, Task 11: max 2, Tasks 12–18: 1 pt each); Grammar &amp; Vocabulary — <strong>18 pts</strong> (Tasks 19–36: 1 pt each). Total automated part: <strong>42 raw points</strong>. The Writing section (<strong>20 pts</strong>: Task 37 — 6 pts, Task 38 — 14 pts) is graded separately by your teacher.</li>
+        <li>The Writing section is graded separately by your teacher.</li>
         <li>Your answers are saved automatically. You have <strong>one attempt</strong>.</li>
       </ul>
     </div>
@@ -1977,7 +1977,7 @@ function screen0_Listening1(){
   return `
     <div class="card">
       <div class="sec-badge">Раздел 1. Аудирование</div>
-      <div class="ex-head-row"><h2 class="ex-title">Задание 1</h2><span class="pts-pill">Max: 3 raw pts (−1 per mistake)</span></div>
+      <div class="ex-head-row"><h2 class="ex-title">Задание 1</h2><span class="pts-pill">Max: 2 raw pts (−1 per mistake)</span></div>
       <div class="ru-rubric">
         Вы услышите 6 высказываний. Установите соответствие между высказываниями каждого говорящего <strong>A–F</strong> и утверждениями, данными в списке <strong>1–7</strong>. Используйте каждое утверждение, обозначенное соответствующей цифрой, <strong>только один раз</strong>. В задании есть <strong>одно лишнее утверждение</strong>. Вы услышите запись дважды.
       </div>
@@ -2014,7 +2014,7 @@ function screen1_Listening2(){
   return `
     <div class="card">
       <div class="sec-badge">Раздел 1. Аудирование</div>
-      <div class="ex-head-row"><h2 class="ex-title">Задание 2</h2><span class="pts-pill">Max: 2 raw pts (−1 per mistake)</span></div>
+      <div class="ex-head-row"><h2 class="ex-title">Задание 2</h2><span class="pts-pill">Max: 3 raw pts (−1 per mistake)</span></div>
       <div class="ru-rubric">
         Вы услышите диалог. Определите, какие из приведённых утверждений <strong>A–G</strong> соответствуют содержанию текста (<strong>1 — True</strong>), какие не соответствуют (<strong>2 — False</strong>) и о чём в тексте не сказано, то есть на основании текста нельзя дать ни положительного, ни отрицательного ответа (<strong>3 — Not stated</strong>). Вы услышите запись дважды.
       </div>
@@ -2721,6 +2721,8 @@ function boot(){
       localStorage.removeItem(CONFIG.STORE_DONE);
       localStorage.removeItem("ruse_eng_11_v23_prog");
       localStorage.removeItem("ruse_eng_11_v23_done");
+      localStorage.removeItem("ruse_eng_11_v24_prog");
+      localStorage.removeItem("ruse_eng_11_v24_done");
       window.history.replaceState({}, document.title, window.location.pathname);
     }
   } catch(e){}
